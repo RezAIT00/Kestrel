@@ -1,0 +1,16 @@
+# Front face + a second material with explicit normals.
+mtllib art/paint.mtl
+o panel
+v 0 0 0 1 0 0
+v 2 0 0
+v 2 1 0
+v 0 1 0
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+vn 0 0 -2
+usemtl Red paint
+f -4/-4 -3/-3 -2/-2 -1/-1
+usemtl Back
+f 3//1 2//1 1//1

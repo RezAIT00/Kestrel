@@ -1,0 +1,11 @@
+[package]
+name = "kestrel-tasks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Bounded job scheduling, frame profiling and CPU budgets for Kestrel"
+
+[[bench]]
+name = "tasks"
+harness = false

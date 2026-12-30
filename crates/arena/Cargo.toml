@@ -1,0 +1,11 @@
+[package]
+name="kestrel-arena"
+version.workspace=true
+edition.workspace=true
+rust-version.workspace=true
+publish=false
+description="Arc Rally, an authoritative multiplayer sample for Kestrel"
+
+[dependencies]
+kestrel = { workspace=true, features=["2d","sockets","bridge"] }
+serde_json.workspace=true

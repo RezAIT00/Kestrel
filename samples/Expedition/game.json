@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "title": "Expedition",
+  "levels": [
+    {
+      "key": "starwake",
+      "source": "levels/01-starwake.kestrel.json"
+    },
+    {
+      "key": "relay",
+      "source": "levels/02-relay.kestrel.json"
+    },
+    {
+      "key": "vault",
+      "source": "levels/03-vault.kestrel.json"
+    },
+    {
+      "key": "beacon",
+      "source": "levels/04-beacon.kestrel.json"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "material": {
+    "color": "#b6ccdf",
+    "emission_color": "#29e7ff",
+    "glow": 0.44,
+    "maps": {
+      "pattern": "panel"
+    },
+    "metallic": 0.62,
+    "roughness": 0.84,
+    "uv_scale": [
+      2,
+      1
+    ]
+  },
+  "version": 1
+}

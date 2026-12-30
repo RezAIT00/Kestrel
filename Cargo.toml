@@ -1,0 +1,64 @@
+[workspace]
+members = ["crates/*"]
+default-members = ["crates/player", "crates/kestrel"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+
+[workspace.dependencies]
+kestrel-gallery = { path = "crates/gallery", version = "0.1.0" }
+kestrel-project = { path = "crates/project", version = "0.1.0" }
+kestrel-web = { path = "crates/web", version = "0.1.0" }
+base64 = "0.22.1"
+kestrel = { path = "crates/kestrel", version = "0.1.0", default-features = false }
+glam = { version = "=0.30.9" }
+miniquad = "=0.4.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+kestrel-ecs = { path = "crates/ecs", version = "0.1.0" }
+kestrel-physics2d = { path = "crates/physics2d", version = "0.1.0" }
+kestrel-physics3d = { path = "crates/physics3d", version = "0.1.0" }
+kestrel-draw2d = { path = "crates/draw2d", version = "0.1.0" }
+kestrel-draw3d = { path = "crates/draw3d", version = "0.1.0" }
+kestrel-import = { path = "crates/import", version = "0.1.0" }
+kestrel-animation = { path = "crates/animation", version = "0.1.0" }
+kestrel-audio = { path = "crates/audio", version = "0.1.0" }
+kestrel-input = { path = "crates/input", version = "0.1.0" }
+kestrel-nav = { path = "crates/nav", version = "0.1.0" }
+kestrel-ai = { path = "crates/ai", version = "0.1.0" }
+kestrel-net = { path = "crates/net", version = "0.1.0" }
+kestrel-sockets = { path = "crates/sockets", version = "0.1.0" }
+kestrel-bridge = { path = "crates/bridge", version = "0.1.0" }
+kestrel-script = { path = "crates/script", version = "0.1.0" }
+kestrel-particles = { path = "crates/particles", version = "0.1.0" }
+kestrel-ui = { path = "crates/ui", version = "0.1.0" }
+kestrel-terrain = { path = "crates/terrain", version = "0.1.0" }
+kestrel-tiles = { path = "crates/tiles", version = "0.1.0" }
+kestrel-scene = { path = "crates/scene", version = "0.1.0" }
+kestrel-tasks = { path = "crates/tasks", version = "0.1.0" }
+kestrel-assets = { path = "crates/assets", version = "0.1.0" }
+kestrel-geometry = { path = "crates/geometry", version = "0.1.0" }
+
+[profile.dev]
+debug = 0
+incremental = true
+split-debuginfo = "off"
+
+[profile.test]
+debug = 0
+incremental = true
+
+[profile.release]
+lto = false
+codegen-units = 16
+strip = "debuginfo"
+
+[profile.dist]
+inherits = "release"
+codegen-units = 1
+lto = "thin"
+panic = "abort"
+strip = "symbols"

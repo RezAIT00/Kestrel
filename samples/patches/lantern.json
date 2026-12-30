@@ -1,0 +1,20 @@
+{
+  "base_revision": 0,
+  "ops": [
+    {
+      "op": "rename",
+      "id": 4,
+      "name": "Amber lantern"
+    },
+    {
+      "op": "set_component",
+      "id": 4,
+      "key": "light",
+      "value": {
+        "color": "#ff962e",
+        "intensity": 22,
+        "range": 4
+      }
+    }
+  ]
+}

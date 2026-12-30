@@ -1,0 +1,4 @@
+[alias]
+kestrel = "run --quiet -p kestrel-cli --"
+studio = "run --quiet -p kestrel-cli -- studio"
+play = "run --quiet -p kestrel-player --release --"

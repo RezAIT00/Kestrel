@@ -1,0 +1,967 @@
+{
+  "name": "Starwake",
+  "next_id": 31,
+  "nodes": [
+    {
+      "components": {
+        "objective": {
+          "win": "STATION IN RANGE"
+        },
+        "world": {
+          "bloom": 0.64,
+          "contrast": 1.06,
+          "horizon": "#331d4b",
+          "mode": "2d",
+          "saturation": 1.15,
+          "sky": "#111532",
+          "span": 12.5,
+          "stars": true,
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "threshold": 0.72,
+          "vignette": 0.38
+        }
+      },
+      "id": 1,
+      "name": "Night sky",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#c083fc",
+          "layer": -8,
+          "shape": "planet"
+        }
+      },
+      "id": 2,
+      "name": "Vesper",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.3,
+        4.3,
+        4.3
+      ],
+      "translation": [
+        4.52,
+        -2.8,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "particles": {
+          "lifetime": 0.48,
+          "offset": [
+            -0.28,
+            0,
+            0
+          ],
+          "preset": "trail",
+          "seed": 37,
+          "size": 0.29
+        },
+        "player": {
+          "bounds": [
+            -7,
+            -5.1,
+            7,
+            5.1
+          ],
+          "radius": 0.25,
+          "speed": 4.4
+        },
+        "sprite": {
+          "color": "#73f5ec",
+          "layer": 8,
+          "shape": "ship"
+        }
+      },
+      "id": 3,
+      "name": "Wisp",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.52,
+        1.52,
+        1.52
+      ],
+      "translation": [
+        -4.97,
+        1.2,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "agent": {
+          "behavior": "follow",
+          "distance": 0.95,
+          "speed": 3.9
+        },
+        "sprite": {
+          "color": "#34dfd0",
+          "layer": 7,
+          "shape": "orb"
+        }
+      },
+      "id": 4,
+      "name": "Scout",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ],
+      "translation": [
+        -5.9,
+        2.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "agent": {
+          "behavior": "hunt",
+          "distance": 0.2,
+          "speed": 1.3
+        },
+        "hazard": {
+          "penalty": 2,
+          "radius": 0.37
+        },
+        "sprite": {
+          "color": "#ff6279",
+          "layer": 5,
+          "shape": "ship"
+        }
+      },
+      "id": 5,
+      "name": "Interceptor",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "translation": [
+        4.78,
+        3.43,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 6,
+      "name": "Sun fragments",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 7,
+      "name": "Debris field",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "spin": [
+            0,
+            0,
+            0.22
+          ]
+        },
+        "sprite": {
+          "color": "#7befef",
+          "layer": -1,
+          "shape": "gate"
+        }
+      },
+      "id": 8,
+      "name": "Transit ring",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.66,
+        2.66,
+        2.66
+      ],
+      "translation": [
+        -5.0,
+        1.2,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#ffc0e3",
+          "layer": -4,
+          "shape": "comet"
+        }
+      },
+      "id": 9,
+      "name": "Halley",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "translation": [
+        -5.15,
+        -4.5,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 0,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 10,
+      "name": "Fragment 1",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        -5.6,
+        -2.8,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 1,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 11,
+      "name": "Fragment 2",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        -2.6,
+        3.56,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 2,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 12,
+      "name": "Fragment 3",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        -0.76,
+        -0.02,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 3,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 13,
+      "name": "Fragment 4",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        1.12,
+        -4.14,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 4,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 14,
+      "name": "Fragment 5",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        3.52,
+        1.83,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 5,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 15,
+      "name": "Fragment 6",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        5.83,
+        -0.97,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "motion": {
+          "bob": 0.11,
+          "phase": 6,
+          "rate": 2.2,
+          "spin": [
+            0,
+            0,
+            0.3
+          ]
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 10
+        },
+        "sprite": {
+          "color": "#ffcc58",
+          "layer": 3,
+          "shape": "star"
+        }
+      },
+      "id": 16,
+      "name": "Fragment 7",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ],
+      "translation": [
+        6.04,
+        4.03,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.7728
+        },
+        "sprite": {
+          "color": "#8c70ad",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 20,
+      "name": "Meteor 1",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.84,
+        1.84,
+        1.84
+      ],
+      "translation": [
+        -3.46,
+        -1.57,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.4452
+        },
+        "sprite": {
+          "color": "#6a679f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 21,
+      "name": "Meteor 2",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.47942555,
+        0.87758255
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ],
+      "translation": [
+        -1.88,
+        -3.94,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.588
+        },
+        "sprite": {
+          "color": "#bf779f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 22,
+      "name": "Meteor 3",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.84147096,
+        0.5403023
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        1.4
+      ],
+      "translation": [
+        1.04,
+        2.09,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.273
+        },
+        "sprite": {
+          "color": "#8c70ad",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 23,
+      "name": "Meteor 4",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.997495,
+        0.0707372
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        2.05,
+        3.04,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.5922
+        },
+        "sprite": {
+          "color": "#6a679f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 24,
+      "name": "Meteor 5",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.9092974,
+        -0.41614684
+      ],
+      "scale": [
+        1.41,
+        1.41,
+        1.41
+      ],
+      "translation": [
+        2.43,
+        -1.45,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.3654
+        },
+        "sprite": {
+          "color": "#bf779f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 25,
+      "name": "Meteor 6",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.5984721,
+        -0.8011436
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "translation": [
+        5.9,
+        1.45,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.3402
+        },
+        "sprite": {
+          "color": "#8c70ad",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 26,
+      "name": "Meteor 7",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.14112,
+        -0.9899925
+      ],
+      "scale": [
+        0.81,
+        0.81,
+        0.81
+      ],
+      "translation": [
+        -5.6,
+        3.81,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.3024
+        },
+        "sprite": {
+          "color": "#6a679f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 27,
+      "name": "Meteor 8",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.35078323,
+        -0.9364567
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "translation": [
+        0.01,
+        4.34,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.31079999999999997
+        },
+        "sprite": {
+          "color": "#bf779f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 28,
+      "name": "Meteor 9",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.7568025,
+        -0.6536436
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "translation": [
+        -2.17,
+        1.46,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.26039999999999996
+        },
+        "sprite": {
+          "color": "#8c70ad",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 29,
+      "name": "Meteor 10",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.9775301,
+        -0.2107958
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ],
+      "translation": [
+        3.97,
+        -4.48,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.252
+        },
+        "sprite": {
+          "color": "#6a679f",
+          "layer": 0,
+          "shape": "asteroid"
+        }
+      },
+      "id": 30,
+      "name": "Meteor 11",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.9589243,
+        0.2836622
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "translation": [
+        -6.43,
+        -0.71,
+        0.0
+      ],
+      "visible": true
+    }
+  ],
+  "revision": 0,
+  "version": 1
+}

@@ -1,0 +1,10 @@
+[package]
+name="kestrel-bridge"
+version.workspace=true
+edition.workspace=true
+rust-version.workspace=true
+publish=false
+description="Bounded Kestrel browser command and event bridge for Rust games"
+
+[dependencies]
+serde_json.workspace=true

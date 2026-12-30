@@ -1,0 +1,16 @@
+# Match embedded Rust source and modules across platforms.
+* text=auto eol=lf
+*.wasm binary
+*.glb binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.zip binary
+
+# Preserve upstream files, including copyright and license text, verbatim.
+web/vendor/gl.js -whitespace
+web/vendor/LICENSE-* -whitespace
+web/vendor/THIRD-PARTY.txt -whitespace
+tools/licenses/*.txt -whitespace

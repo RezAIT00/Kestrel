@@ -1,0 +1,15 @@
+{
+  "material": {
+    "color": "#95b4d1",
+    "maps": {
+      "pattern": "carbon"
+    },
+    "metallic": 0.7,
+    "roughness": 0.77,
+    "uv_scale": [
+      1,
+      8
+    ]
+  },
+  "version": 1
+}

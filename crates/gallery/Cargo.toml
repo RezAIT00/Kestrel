@@ -1,0 +1,12 @@
+[package]
+name = "kestrel-gallery"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+kestrel = { workspace = true, features = ["project","terrain","2d"] }
+
+[dev-dependencies]
+serde_json.workspace=true

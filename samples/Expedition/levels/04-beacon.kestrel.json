@@ -1,0 +1,1934 @@
+{
+  "name": "Beacon Bay",
+  "next_id": 94,
+  "nodes": [
+    {
+      "components": {
+        "objective": {
+          "win": "WELCOME HOME"
+        },
+        "world": {
+          "ambient": "#92a6b5",
+          "distance": 21.8,
+          "fog": 0.008,
+          "horizon": "#ecf7f6",
+          "pitch": 28,
+          "radar": true,
+          "shadows": true,
+          "sky": "#62a7de",
+          "strength": 3.25,
+          "sun": "#ffeacd",
+          "sun_direction": [
+            0.53,
+            -1,
+            -0.38
+          ],
+          "target": [
+            0,
+            1.25,
+            0
+          ],
+          "yaw": 27
+        }
+      },
+      "id": 1,
+      "name": "Daylight",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "island"
+        }
+      },
+      "id": 2,
+      "name": "Beacon Island",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 1.13
+        },
+        "mesh": {
+          "shape": "lighthouse"
+        }
+      },
+      "id": 3,
+      "name": "North Light",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -2.6,
+        0.0,
+        -1.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "light": {
+          "color": "#ffb24e",
+          "intensity": 13,
+          "range": 3.4
+        }
+      },
+      "id": 4,
+      "name": "Lantern",
+      "parent": 3,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        5.06,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 1.18
+        },
+        "mesh": {
+          "shape": "cabin"
+        }
+      },
+      "id": 5,
+      "name": "Keeper's cottage",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.0799147,
+        0.0,
+        0.99680173
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        1.38,
+        0.0,
+        -0.77
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "dock"
+        }
+      },
+      "id": 6,
+      "name": "Timber jetty",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        2.74,
+        -0.05,
+        4.98
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "shape": "sea"
+        }
+      },
+      "id": 7,
+      "name": "South channel",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        -0.69,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "sailboat"
+        },
+        "script": {
+          "file": "scripts/04-beacon-8.rs",
+          "params": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "id": 8,
+      "name": "Tern",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.30029318,
+        0.0,
+        0.95384693
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -5.3,
+        -0.62,
+        5.65
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "animation": {
+          "frames": 150,
+          "keys": [
+            {
+              "ease": "sine",
+              "frame": 0,
+              "rotation": [
+                0,
+                0,
+                -0.07,
+                0.99754699
+              ],
+              "translation": [
+                5.68,
+                -0.67,
+                4.63
+              ]
+            },
+            {
+              "ease": "sine",
+              "frame": 75,
+              "rotation": [
+                0,
+                0,
+                0.1,
+                0.99498744
+              ],
+              "translation": [
+                5.68,
+                -0.48,
+                4.63
+              ]
+            },
+            {
+              "frame": 150,
+              "rotation": [
+                0,
+                0,
+                -0.07,
+                0.99754699
+              ],
+              "translation": [
+                5.68,
+                -0.67,
+                4.63
+              ]
+            }
+          ],
+          "playback": "loop"
+        },
+        "mesh": {
+          "shape": "buoy"
+        }
+      },
+      "id": 9,
+      "name": "Marker buoy",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        5.68,
+        -0.67,
+        4.63
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "pilot"
+        },
+        "player": {
+          "bounds": [
+            -5.05,
+            -3,
+            5.05,
+            3.6
+          ],
+          "radius": 0.23,
+          "speed": 3.8
+        }
+      },
+      "id": 10,
+      "name": "Courier",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.05,
+        0.08,
+        2.38
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "agent": {
+          "behavior": "follow",
+          "distance": 1.15,
+          "radius": 2.8,
+          "speed": 3.15
+        },
+        "mesh": {
+          "shape": "drone"
+        }
+      },
+      "id": 11,
+      "name": "Pip · companion",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        1.4,
+        1.14,
+        2.98
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 12,
+      "name": "Signal shards",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 13,
+      "name": "Pine grove",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 14,
+      "name": "Shoreline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 15,
+      "name": "Garden",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 16,
+      "name": "Cloud bank",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "crate"
+        }
+      },
+      "id": 17,
+      "name": "Supplies",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.08987855,
+        0.0,
+        0.9959527
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        3.48,
+        0.34,
+        1.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "crate"
+        }
+      },
+      "id": 18,
+      "name": "Spare rope crate",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.09485717,
+        0.0,
+        0.9954909
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "translation": [
+        3.86,
+        0.255,
+        1.19
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff8819",
+          "glow": 0.16,
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "shape": "crystal"
+        },
+        "motion": {
+          "bob": 0.13,
+          "phase": 0,
+          "rate": 2.5,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        },
+        "pickup": {
+          "radius": 0.55
+        }
+      },
+      "id": 20,
+      "name": "Shard 01",
+      "parent": 12,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -4.36,
+        0.69,
+        0.62
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff8819",
+          "glow": 0.16,
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "shape": "crystal"
+        },
+        "motion": {
+          "bob": 0.13,
+          "phase": 1,
+          "rate": 2.5,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        },
+        "pickup": {
+          "radius": 0.55
+        }
+      },
+      "id": 21,
+      "name": "Shard 02",
+      "parent": 12,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -0.48,
+        0.69,
+        -2.77
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff8819",
+          "glow": 0.16,
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "shape": "crystal"
+        },
+        "motion": {
+          "bob": 0.13,
+          "phase": 2,
+          "rate": 2.5,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        },
+        "pickup": {
+          "radius": 0.55
+        }
+      },
+      "id": 22,
+      "name": "Shard 03",
+      "parent": 12,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        3.82,
+        0.69,
+        -1.68
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff8819",
+          "glow": 0.16,
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "shape": "crystal"
+        },
+        "motion": {
+          "bob": 0.13,
+          "phase": 3,
+          "rate": 2.5,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        },
+        "pickup": {
+          "radius": 0.55
+        }
+      },
+      "id": 23,
+      "name": "Shard 04",
+      "parent": 12,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        4.17,
+        0.69,
+        2.42
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff8819",
+          "glow": 0.16,
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "shape": "crystal"
+        },
+        "motion": {
+          "bob": 0.13,
+          "phase": 4,
+          "rate": 2.5,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        },
+        "pickup": {
+          "radius": 0.55
+        }
+      },
+      "id": 24,
+      "name": "Shard 05",
+      "parent": 12,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -2.37,
+        0.69,
+        2.79
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.2223
+        },
+        "mesh": {
+          "color": "#e2fbe9",
+          "shape": "pine"
+        }
+      },
+      "id": 30,
+      "name": "Fir 1",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "translation": [
+        -4.68,
+        0.0,
+        -1.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1577
+        },
+        "mesh": {
+          "color": "#d6e8ff",
+          "shape": "pine"
+        }
+      },
+      "id": 31,
+      "name": "Fir 2",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.86742324,
+        0.0,
+        0.49757105
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "translation": [
+        -4.06,
+        0.0,
+        -2.51
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1292
+        },
+        "mesh": {
+          "color": "#faffc4",
+          "shape": "pine"
+        }
+      },
+      "id": 32,
+      "name": "Fir 3",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.86320937,
+        0.0,
+        -0.5048461
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ],
+      "translation": [
+        -5.48,
+        0.0,
+        -0.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1691
+        },
+        "mesh": {
+          "color": "#e2fbe9",
+          "shape": "pine"
+        }
+      },
+      "id": 33,
+      "name": "Fir 4",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.008407247,
+        0.0,
+        -0.99996465
+      ],
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ],
+      "translation": [
+        -5.15,
+        0.0,
+        1.68
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.2223
+        },
+        "mesh": {
+          "color": "#d6e8ff",
+          "shape": "pine"
+        }
+      },
+      "id": 34,
+      "name": "Fir 5",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.8715758,
+        0.0,
+        -0.4902608
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "translation": [
+        0.4,
+        0.0,
+        -3.54
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1748
+        },
+        "mesh": {
+          "color": "#faffc4",
+          "shape": "pine"
+        }
+      },
+      "id": 35,
+      "name": "Fir 6",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.8589345,
+        0.0,
+        0.5120855
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "translation": [
+        1.62,
+        0.0,
+        -3.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1976
+        },
+        "mesh": {
+          "color": "#e2fbe9",
+          "shape": "pine"
+        }
+      },
+      "id": 36,
+      "name": "Fir 7",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.0168139,
+        0.0,
+        0.9998586
+      ],
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "translation": [
+        2.61,
+        0.0,
+        -3.72
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1615
+        },
+        "mesh": {
+          "color": "#d6e8ff",
+          "shape": "pine"
+        }
+      },
+      "id": 37,
+      "name": "Fir 8",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.87566674,
+        0.0,
+        0.48291594
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "translation": [
+        3.09,
+        0.0,
+        -2.62
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.21280000000000002
+        },
+        "mesh": {
+          "color": "#faffc4",
+          "shape": "pine"
+        }
+      },
+      "id": 38,
+      "name": "Fir 9",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        0.8545989,
+        0.0,
+        -0.51928866
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "translation": [
+        4.56,
+        0.0,
+        -1.17
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1406
+        },
+        "mesh": {
+          "color": "#e2fbe9",
+          "shape": "pine"
+        }
+      },
+      "id": 39,
+      "name": "Fir 10",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.025219366,
+        0.0,
+        -0.99968195
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "translation": [
+        5.15,
+        0.0,
+        -0.42
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.1159
+        },
+        "mesh": {
+          "color": "#d6e8ff",
+          "shape": "pine"
+        }
+      },
+      "id": 40,
+      "name": "Fir 11",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.8796958,
+        0.0,
+        -0.47553694
+      ],
+      "scale": [
+        0.61,
+        0.61,
+        0.61
+      ],
+      "translation": [
+        5.22,
+        0.0,
+        1.07
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "radius": 0.12350000000000001
+        },
+        "mesh": {
+          "color": "#faffc4",
+          "shape": "pine"
+        }
+      },
+      "id": 41,
+      "name": "Fir 12",
+      "parent": 13,
+      "rotation": [
+        0.0,
+        -0.8502029,
+        0.0,
+        0.5264551
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -3.96,
+        0.0,
+        2.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 50,
+      "name": "Basalt 1",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        1.35
+      ],
+      "translation": [
+        -5.54,
+        -0.65,
+        3.66
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 51,
+      "name": "Basalt 2",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.64421767,
+        0.0,
+        0.7648422
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "translation": [
+        -6.89,
+        -0.65,
+        2.82
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 52,
+      "name": "Basalt 3",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.98544973,
+        0.0,
+        0.16996714
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -7.46,
+        -0.68,
+        1.74
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 53,
+      "name": "Basalt 4",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.86320937,
+        0.0,
+        -0.5048461
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "translation": [
+        -2.07,
+        -0.56,
+        5.38
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 54,
+      "name": "Basalt 5",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.33498815,
+        0.0,
+        -0.94222236
+      ],
+      "scale": [
+        0.51,
+        0.51,
+        0.51
+      ],
+      "translation": [
+        -0.97,
+        -0.64,
+        5.93
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 55,
+      "name": "Basalt 6",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        -0.35078323,
+        0.0,
+        -0.9364567
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "translation": [
+        5.13,
+        -0.56,
+        3.92
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 56,
+      "name": "Basalt 7",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        -0.8715758,
+        0.0,
+        -0.4902608
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "translation": [
+        6.33,
+        -0.58,
+        3.41
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 57,
+      "name": "Basalt 8",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        -0.98245263,
+        0.0,
+        0.18651237
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "translation": [
+        7.08,
+        -0.55,
+        -1.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 58,
+      "name": "Basalt 9",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        -0.63126665,
+        0.0,
+        0.77556586
+      ],
+      "scale": [
+        0.67,
+        0.67,
+        0.67
+      ],
+      "translation": [
+        7.72,
+        -0.65,
+        -2.58
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 59,
+      "name": "Basalt 10",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.0168139,
+        0.0,
+        0.9998586
+      ],
+      "scale": [
+        0.49,
+        0.49,
+        0.49
+      ],
+      "translation": [
+        7.35,
+        -0.63,
+        -3.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 60,
+      "name": "Basalt 11",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.6569866,
+        0.0,
+        0.75390226
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ],
+      "translation": [
+        4.51,
+        0.03,
+        0.62
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 61,
+      "name": "Basalt 12",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.98816824,
+        0.0,
+        0.15337387
+      ],
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ],
+      "translation": [
+        -4.86,
+        0.02,
+        -0.67
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      },
+      "id": 62,
+      "name": "Basalt 13",
+      "parent": 14,
+      "rotation": [
+        0.0,
+        0.8545989,
+        0.0,
+        -0.51928866
+      ],
+      "scale": [
+        0.31,
+        0.31,
+        0.31
+      ],
+      "translation": [
+        -3.56,
+        0.01,
+        2.36
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 70,
+      "name": "Wildflowers 1",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "translation": [
+        -3.25,
+        0.035,
+        1.12
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 71,
+      "name": "Wildflowers 2",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.47942555,
+        0.0,
+        0.87758255
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "translation": [
+        -3.58,
+        0.035,
+        1.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 72,
+      "name": "Wildflowers 3",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.84147096,
+        0.0,
+        0.5403023
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ],
+      "translation": [
+        -0.13,
+        0.035,
+        1.44
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 73,
+      "name": "Wildflowers 4",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.997495,
+        0.0,
+        0.0707372
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "translation": [
+        2.9,
+        0.035,
+        0.6
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 74,
+      "name": "Wildflowers 5",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.9092974,
+        0.0,
+        -0.41614684
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "translation": [
+        3.39,
+        0.035,
+        0.27
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 75,
+      "name": "Wildflowers 6",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.5984721,
+        0.0,
+        -0.8011436
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "translation": [
+        -1.76,
+        0.035,
+        3.61
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 76,
+      "name": "Wildflowers 7",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        0.14112,
+        0.0,
+        -0.9899925
+      ],
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ],
+      "translation": [
+        4.44,
+        0.035,
+        1.83
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 77,
+      "name": "Wildflowers 8",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        -0.35078323,
+        0.0,
+        -0.9364567
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "translation": [
+        -5.02,
+        0.035,
+        0.87
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 78,
+      "name": "Wildflowers 9",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        -0.7568025,
+        0.0,
+        -0.6536436
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "translation": [
+        1.74,
+        0.035,
+        3.56
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      },
+      "id": 79,
+      "name": "Wildflowers 10",
+      "parent": 15,
+      "rotation": [
+        0.0,
+        -0.9775301,
+        0.0,
+        -0.2107958
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "translation": [
+        -1.12,
+        0.035,
+        -2.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "receive": false,
+          "shape": "cloud"
+        },
+        "motion": {
+          "bob": 0.18,
+          "phase": 0,
+          "rate": 0.4
+        }
+      },
+      "id": 90,
+      "name": "Cloud 1",
+      "parent": 16,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.33,
+        1.33,
+        1.33
+      ],
+      "translation": [
+        -9.0,
+        4.5,
+        -6.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "receive": false,
+          "shape": "cloud"
+        },
+        "motion": {
+          "bob": 0.18,
+          "phase": 1,
+          "rate": 0.4
+        }
+      },
+      "id": 91,
+      "name": "Cloud 2",
+      "parent": 16,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.23
+      ],
+      "translation": [
+        6.2,
+        4.1,
+        -7.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "receive": false,
+          "shape": "cloud"
+        },
+        "motion": {
+          "bob": 0.18,
+          "phase": 2,
+          "rate": 0.4
+        }
+      },
+      "id": 92,
+      "name": "Cloud 3",
+      "parent": 16,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "translation": [
+        -2.0,
+        5.4,
+        -12.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "receive": false,
+          "shape": "cloud"
+        },
+        "motion": {
+          "bob": 0.18,
+          "phase": 3,
+          "rate": 0.4
+        }
+      },
+      "id": 93,
+      "name": "Cloud 4",
+      "parent": 16,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "translation": [
+        11.4,
+        6.3,
+        -9.6
+      ],
+      "visible": true
+    }
+  ],
+  "revision": 0,
+  "version": 1
+}

@@ -1,0 +1,10 @@
+[package]
+name = "kestrel-sockets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Bounded binary WebSocket transport for Kestrel native and browser games"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+tungstenite = { version = "0.28", default-features = false, features = ["handshake"] }

@@ -1,0 +1,1598 @@
+{
+  "version": 1,
+  "name": "Beacon Bay",
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Daylight",
+      "components": {
+        "world": {
+          "sky": "#62a7de",
+          "horizon": "#ecf7f6",
+          "ambient": "#92a6b5",
+          "sun": "#ffeacd",
+          "sun_direction": [
+            0.53,
+            -1,
+            -0.38
+          ],
+          "strength": 3.25,
+          "shadows": true,
+          "fog": 0.008,
+          "radar": true,
+          "yaw": 27,
+          "pitch": 28,
+          "distance": 21.8,
+          "target": [
+            0,
+            1.25,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Beacon Island",
+      "components": {
+        "mesh": {
+          "shape": "island"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "North Light",
+      "translation": [
+        -2.6,
+        0,
+        -1.45
+      ],
+      "components": {
+        "mesh": {
+          "shape": "lighthouse"
+        },
+        "blocker": {
+          "radius": 1.13
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Lantern",
+      "parent": 3,
+      "translation": [
+        0,
+        5.06,
+        0
+      ],
+      "components": {
+        "light": {
+          "color": "#ffb24e",
+          "range": 3.4,
+          "intensity": 13
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Keeper's cottage",
+      "rotation": [
+        0,
+        -0.0799146939691727,
+        0,
+        0.9968017063026194
+      ],
+      "translation": [
+        1.38,
+        0,
+        -0.77
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cabin"
+        },
+        "blocker": {
+          "radius": 1.18
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Timber jetty",
+      "translation": [
+        2.74,
+        -0.05,
+        4.98
+      ],
+      "components": {
+        "mesh": {
+          "shape": "dock"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "South channel",
+      "translation": [
+        0,
+        -0.69,
+        0
+      ],
+      "components": {
+        "mesh": {
+          "shape": "sea",
+          "cast": false
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Tern",
+      "rotation": [
+        0,
+        0.3002931752092615,
+        0,
+        0.9538469525677271
+      ],
+      "translation": [
+        -5.3,
+        -0.62,
+        5.65
+      ],
+      "components": {
+        "mesh": {
+          "shape": "sailboat"
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\npub fn update(ctx: &mut Context) {\n    ctx.state[0] += ctx.dt;\n    let phase = 2.0 * ctx.state[0];\n    ctx.offset(0.0, 0.06 * phase.sin(), 0.0);\n    ctx.turn(0.0, 0.0, 0.07 * phase.cos() * ctx.dt);\n}\n",
+          "params": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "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"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Marker buoy",
+      "translation": [
+        5.68,
+        -0.67,
+        4.63
+      ],
+      "components": {
+        "mesh": {
+          "shape": "buoy"
+        },
+        "animation": {
+          "frames": 150,
+          "playback": "loop",
+          "keys": [
+            {
+              "frame": 0,
+              "translation": [
+                5.68,
+                -0.67,
+                4.63
+              ],
+              "rotation": [
+                0,
+                0,
+                -0.07,
+                0.99754699
+              ],
+              "ease": "sine"
+            },
+            {
+              "frame": 75,
+              "translation": [
+                5.68,
+                -0.48,
+                4.63
+              ],
+              "rotation": [
+                0,
+                0,
+                0.1,
+                0.99498744
+              ],
+              "ease": "sine"
+            },
+            {
+              "frame": 150,
+              "translation": [
+                5.68,
+                -0.67,
+                4.63
+              ],
+              "rotation": [
+                0,
+                0,
+                -0.07,
+                0.99754699
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Courier",
+      "translation": [
+        0.05,
+        0.08,
+        2.38
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pilot"
+        },
+        "player": {
+          "speed": 3.8,
+          "radius": 0.23,
+          "bounds": [
+            -5.05,
+            -3,
+            5.05,
+            3.6
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Pip · companion",
+      "translation": [
+        1.4,
+        1.14,
+        2.98
+      ],
+      "components": {
+        "mesh": {
+          "shape": "drone"
+        },
+        "agent": {
+          "behavior": "follow",
+          "speed": 3.15,
+          "radius": 2.8,
+          "distance": 1.15
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Signal shards",
+      "components": {}
+    },
+    {
+      "id": 13,
+      "name": "Pine grove",
+      "components": {}
+    },
+    {
+      "id": 14,
+      "name": "Shoreline",
+      "components": {}
+    },
+    {
+      "id": 15,
+      "name": "Garden",
+      "components": {}
+    },
+    {
+      "id": 16,
+      "name": "Cloud bank",
+      "components": {}
+    },
+    {
+      "id": 17,
+      "name": "Supplies",
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "rotation": [
+        0,
+        0.08987854919801104,
+        0,
+        0.9959527330119943
+      ],
+      "translation": [
+        3.48,
+        0.34,
+        1.9
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crate"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Spare rope crate",
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        -0.0948571686345573,
+        0,
+        0.9954908927552453
+      ],
+      "translation": [
+        3.86,
+        0.255,
+        1.19
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crate"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Shard 01",
+      "parent": 12,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -4.36,
+        0.69,
+        0.62
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff8819",
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "glow": 0.16
+        },
+        "pickup": {
+          "radius": 0.55
+        },
+        "motion": {
+          "bob": 0.13,
+          "rate": 2.5,
+          "phase": 0,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "Shard 02",
+      "parent": 12,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -0.48,
+        0.69,
+        -2.77
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff8819",
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "glow": 0.16
+        },
+        "pickup": {
+          "radius": 0.55
+        },
+        "motion": {
+          "bob": 0.13,
+          "rate": 2.5,
+          "phase": 1,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "Shard 03",
+      "parent": 12,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        3.82,
+        0.69,
+        -1.68
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff8819",
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "glow": 0.16
+        },
+        "pickup": {
+          "radius": 0.55
+        },
+        "motion": {
+          "bob": 0.13,
+          "rate": 2.5,
+          "phase": 2,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Shard 04",
+      "parent": 12,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        4.17,
+        0.69,
+        2.42
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff8819",
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "glow": 0.16
+        },
+        "pickup": {
+          "radius": 0.55
+        },
+        "motion": {
+          "bob": 0.13,
+          "rate": 2.5,
+          "phase": 3,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Shard 05",
+      "parent": 12,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "translation": [
+        -2.37,
+        0.69,
+        2.79
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff8819",
+          "metallic": 0.21,
+          "roughness": 0.2,
+          "glow": 0.16
+        },
+        "pickup": {
+          "radius": 0.55
+        },
+        "motion": {
+          "bob": 0.13,
+          "rate": 2.5,
+          "phase": 4,
+          "spin": [
+            0,
+            1.65,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Fir 1",
+      "parent": 13,
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "translation": [
+        -4.68,
+        0,
+        -1.91
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#e2fbe9"
+        },
+        "blocker": {
+          "radius": 0.2223
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "Fir 2",
+      "parent": 13,
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "rotation": [
+        0,
+        0.867423225594017,
+        0,
+        0.49757104789172696
+      ],
+      "translation": [
+        -4.06,
+        0,
+        -2.51
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#d6e8ff"
+        },
+        "blocker": {
+          "radius": 0.1577
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "Fir 3",
+      "parent": 13,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ],
+      "rotation": [
+        0,
+        0.8632093666488737,
+        0,
+        -0.5048461045998576
+      ],
+      "translation": [
+        -5.48,
+        0,
+        -0.85
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#faffc4"
+        },
+        "blocker": {
+          "radius": 0.1292
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "Fir 4",
+      "parent": 13,
+      "scale": [
+        0.89,
+        0.89,
+        0.89
+      ],
+      "rotation": [
+        0,
+        -0.008407247367149063,
+        0,
+        -0.999964658471342
+      ],
+      "translation": [
+        -5.15,
+        0,
+        1.68
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#e2fbe9"
+        },
+        "blocker": {
+          "radius": 0.1691
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "Fir 5",
+      "parent": 13,
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "rotation": [
+        0,
+        -0.8715757724135882,
+        0,
+        -0.4902608213406994
+      ],
+      "translation": [
+        0.4,
+        0,
+        -3.54
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#d6e8ff"
+        },
+        "blocker": {
+          "radius": 0.2223
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "Fir 6",
+      "parent": 13,
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ],
+      "rotation": [
+        0,
+        -0.858934493426592,
+        0,
+        0.5120854772418407
+      ],
+      "translation": [
+        1.62,
+        0,
+        -3.16
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#faffc4"
+        },
+        "blocker": {
+          "radius": 0.1748
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "Fir 7",
+      "parent": 13,
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "rotation": [
+        0,
+        0.0168139004843506,
+        0,
+        0.9998586363834151
+      ],
+      "translation": [
+        2.61,
+        0,
+        -3.72
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#e2fbe9"
+        },
+        "blocker": {
+          "radius": 0.1976
+        }
+      }
+    },
+    {
+      "id": 37,
+      "name": "Fir 8",
+      "parent": 13,
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "rotation": [
+        0,
+        0.8756667135928826,
+        0,
+        0.48291594165593704
+      ],
+      "translation": [
+        3.09,
+        0,
+        -2.62
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#d6e8ff"
+        },
+        "blocker": {
+          "radius": 0.1615
+        }
+      }
+    },
+    {
+      "id": 38,
+      "name": "Fir 9",
+      "parent": 13,
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "rotation": [
+        0,
+        0.8545989080882804,
+        0,
+        -0.5192886541166856
+      ],
+      "translation": [
+        4.56,
+        0,
+        -1.17
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#faffc4"
+        },
+        "blocker": {
+          "radius": 0.21280000000000002
+        }
+      }
+    },
+    {
+      "id": 39,
+      "name": "Fir 10",
+      "parent": 13,
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "rotation": [
+        0,
+        -0.025219365143660497,
+        0,
+        -0.9996819412301848
+      ],
+      "translation": [
+        5.15,
+        0,
+        -0.42
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#e2fbe9"
+        },
+        "blocker": {
+          "radius": 0.1406
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "Fir 11",
+      "parent": 13,
+      "scale": [
+        0.61,
+        0.61,
+        0.61
+      ],
+      "rotation": [
+        0,
+        -0.87969575997167,
+        0,
+        -0.4755369279959925
+      ],
+      "translation": [
+        5.22,
+        0,
+        1.07
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#d6e8ff"
+        },
+        "blocker": {
+          "radius": 0.1159
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "Fir 12",
+      "parent": 13,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "rotation": [
+        0,
+        -0.8502029170863663,
+        0,
+        0.526455126081828
+      ],
+      "translation": [
+        -3.96,
+        0,
+        2.16
+      ],
+      "components": {
+        "mesh": {
+          "shape": "pine",
+          "color": "#faffc4"
+        },
+        "blocker": {
+          "radius": 0.12350000000000001
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "Basalt 1",
+      "parent": 14,
+      "scale": [
+        1.35,
+        1.35,
+        1.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "translation": [
+        -5.54,
+        -0.65,
+        3.66
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "name": "Basalt 2",
+      "parent": 14,
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "rotation": [
+        0,
+        0.644217687237691,
+        0,
+        0.7648421872844885
+      ],
+      "translation": [
+        -6.89,
+        -0.65,
+        2.82
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "Basalt 3",
+      "parent": 14,
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "rotation": [
+        0,
+        0.9854497299884601,
+        0,
+        0.16996714290024104
+      ],
+      "translation": [
+        -7.46,
+        -0.68,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "Basalt 4",
+      "parent": 14,
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ],
+      "rotation": [
+        0,
+        0.8632093666488739,
+        0,
+        -0.5048461045998571
+      ],
+      "translation": [
+        -2.07,
+        -0.56,
+        5.38
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "Basalt 5",
+      "parent": 14,
+      "scale": [
+        0.51,
+        0.51,
+        0.51
+      ],
+      "rotation": [
+        0,
+        0.3349881501559051,
+        0,
+        -0.9422223406686581
+      ],
+      "translation": [
+        -0.97,
+        -0.64,
+        5.93
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "Basalt 6",
+      "parent": 14,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "rotation": [
+        0,
+        -0.35078322768961984,
+        0,
+        -0.9364566872907963
+      ],
+      "translation": [
+        5.13,
+        -0.56,
+        3.92
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "name": "Basalt 7",
+      "parent": 14,
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "rotation": [
+        0,
+        -0.8715757724135877,
+        0,
+        -0.4902608213407002
+      ],
+      "translation": [
+        6.33,
+        -0.58,
+        3.41
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "name": "Basalt 8",
+      "parent": 14,
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "rotation": [
+        0,
+        -0.9824526126243326,
+        0,
+        0.18651236942257488
+      ],
+      "translation": [
+        7.08,
+        -0.55,
+        -1.85
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "name": "Basalt 9",
+      "parent": 14,
+      "scale": [
+        0.67,
+        0.67,
+        0.67
+      ],
+      "rotation": [
+        0,
+        -0.6312666378723216,
+        0,
+        0.7755658785102496
+      ],
+      "translation": [
+        7.72,
+        -0.65,
+        -2.58
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "name": "Basalt 10",
+      "parent": 14,
+      "scale": [
+        0.49,
+        0.49,
+        0.49
+      ],
+      "rotation": [
+        0,
+        0.016813900484349713,
+        0,
+        0.9998586363834151
+      ],
+      "translation": [
+        7.35,
+        -0.63,
+        -3.2
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "Basalt 11",
+      "parent": 14,
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ],
+      "rotation": [
+        0,
+        0.6569865987187891,
+        0,
+        0.7539022543433046
+      ],
+      "translation": [
+        4.51,
+        0.03,
+        0.62
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "name": "Basalt 12",
+      "parent": 14,
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ],
+      "rotation": [
+        0,
+        0.9881682338770003,
+        0,
+        0.15337386203786524
+      ],
+      "translation": [
+        -4.86,
+        0.02,
+        -0.67
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "Basalt 13",
+      "parent": 14,
+      "scale": [
+        0.31,
+        0.31,
+        0.31
+      ],
+      "rotation": [
+        0,
+        0.8545989080882814,
+        0,
+        -0.5192886541166841
+      ],
+      "translation": [
+        -3.56,
+        0.01,
+        2.36
+      ],
+      "components": {
+        "mesh": {
+          "shape": "rock"
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "Wildflowers 1",
+      "parent": 15,
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "translation": [
+        -3.25,
+        0.035,
+        1.12
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "Wildflowers 2",
+      "parent": 15,
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "rotation": [
+        0,
+        0.479425538604203,
+        0,
+        0.8775825618903728
+      ],
+      "translation": [
+        -3.58,
+        0.035,
+        1.35
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "Wildflowers 3",
+      "parent": 15,
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ],
+      "rotation": [
+        0,
+        0.8414709848078965,
+        0,
+        0.5403023058681398
+      ],
+      "translation": [
+        -0.13,
+        0.035,
+        1.44
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "Wildflowers 4",
+      "parent": 15,
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "rotation": [
+        0,
+        0.9974949866040544,
+        0,
+        0.0707372016677029
+      ],
+      "translation": [
+        2.9,
+        0.035,
+        0.6
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "Wildflowers 5",
+      "parent": 15,
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "rotation": [
+        0,
+        0.9092974268256817,
+        0,
+        -0.4161468365471424
+      ],
+      "translation": [
+        3.39,
+        0.035,
+        0.27
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "name": "Wildflowers 6",
+      "parent": 15,
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "rotation": [
+        0,
+        0.5984721441039565,
+        0,
+        -0.8011436155469337
+      ],
+      "translation": [
+        -1.76,
+        0.035,
+        3.61
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "name": "Wildflowers 7",
+      "parent": 15,
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ],
+      "rotation": [
+        0,
+        0.1411200080598672,
+        0,
+        -0.9899924966004454
+      ],
+      "translation": [
+        4.44,
+        0.035,
+        1.83
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "name": "Wildflowers 8",
+      "parent": 15,
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ],
+      "rotation": [
+        0,
+        -0.35078322768961984,
+        0,
+        -0.9364566872907963
+      ],
+      "translation": [
+        -5.02,
+        0.035,
+        0.87
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "name": "Wildflowers 9",
+      "parent": 15,
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "rotation": [
+        0,
+        -0.7568024953079282,
+        0,
+        -0.6536436208636119
+      ],
+      "translation": [
+        1.74,
+        0.035,
+        3.56
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "name": "Wildflowers 10",
+      "parent": 15,
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ],
+      "rotation": [
+        0,
+        -0.977530117665097,
+        0,
+        -0.2107957994307797
+      ],
+      "translation": [
+        -1.12,
+        0.035,
+        -2.8
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "name": "Cloud 1",
+      "parent": 16,
+      "scale": [
+        1.33,
+        1.33,
+        1.33
+      ],
+      "translation": [
+        -9,
+        4.5,
+        -6.5
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cloud",
+          "cast": false,
+          "receive": false
+        },
+        "motion": {
+          "bob": 0.18,
+          "rate": 0.4,
+          "phase": 0
+        }
+      }
+    },
+    {
+      "id": 91,
+      "name": "Cloud 2",
+      "parent": 16,
+      "scale": [
+        1.23,
+        1.23,
+        1.23
+      ],
+      "translation": [
+        6.2,
+        4.1,
+        -7.2
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cloud",
+          "cast": false,
+          "receive": false
+        },
+        "motion": {
+          "bob": 0.18,
+          "rate": 0.4,
+          "phase": 1
+        }
+      }
+    },
+    {
+      "id": 92,
+      "name": "Cloud 3",
+      "parent": 16,
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ],
+      "translation": [
+        -2,
+        5.4,
+        -12
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cloud",
+          "cast": false,
+          "receive": false
+        },
+        "motion": {
+          "bob": 0.18,
+          "rate": 0.4,
+          "phase": 2
+        }
+      }
+    },
+    {
+      "id": 93,
+      "name": "Cloud 4",
+      "parent": 16,
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "translation": [
+        11.4,
+        6.3,
+        -9.6
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cloud",
+          "cast": false,
+          "receive": false
+        },
+        "motion": {
+          "bob": 0.18,
+          "rate": 0.4,
+          "phase": 3
+        }
+      }
+    }
+  ]
+}

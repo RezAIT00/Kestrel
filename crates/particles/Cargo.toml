@@ -1,0 +1,10 @@
+[package]
+name = "kestrel-particles"
+description = "Seeded 2D and 3D particle simulation, billboard extraction and ribbon meshes for Kestrel"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true

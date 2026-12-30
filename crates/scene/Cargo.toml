@@ -1,0 +1,11 @@
+[package]
+name = "kestrel-scene"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam = { workspace = true, features = ["serde"] }
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }

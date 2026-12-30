@@ -1,0 +1,2015 @@
+{
+  "name": "Relay Run",
+  "next_id": 75,
+  "nodes": [
+    {
+      "components": {
+        "objective": {
+          "channel": 3,
+          "collect_all": false,
+          "limit_ticks": 2700,
+          "lose": "SIGNAL LOST",
+          "max_hits": 3,
+          "show_hints": false,
+          "win": "STATION ONLINE"
+        },
+        "world": {
+          "bloom": 0.53,
+          "contrast": 1.025,
+          "horizon": "#13243a",
+          "mode": "2d",
+          "portrait_width": 8.9,
+          "saturation": 1.05,
+          "sky": "#060f1d",
+          "span": 12.6,
+          "stars": true,
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "threshold": 0.75,
+          "vignette": 0.33,
+          "width": 21.7
+        }
+      },
+      "id": 1,
+      "name": "Cargo orbit",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "particles": {
+          "color": "#61f5e5",
+          "fade": "#6a74ec",
+          "lifetime": 0.38,
+          "offset": [
+            -0.32,
+            0,
+            0
+          ],
+          "preset": "trail",
+          "radius": 0.03,
+          "rate": 20,
+          "seed": 124,
+          "size": 0.14
+        },
+        "player": {
+          "bounds": [
+            -9.13,
+            -4.28,
+            9.13,
+            4.28
+          ],
+          "radius": 0.34,
+          "speed": 4.7
+        },
+        "sprite": {
+          "color": "#ffbc42",
+          "layer": 15,
+          "shape": "rover"
+        }
+      },
+      "id": 2,
+      "name": "Pip",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.11,
+        1.11,
+        1.0
+      ],
+      "translation": [
+        -8.0,
+        2.85,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "top_left",
+          "color": "#e5faff",
+          "panel": true,
+          "size": 1.75,
+          "text": "RELAY   {active} / 3"
+        }
+      },
+      "id": 3,
+      "name": "HUD",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "top_right",
+          "color": "#ffbc42",
+          "panel": true,
+          "size": 1.75,
+          "text": "{remaining} S    + {lives}"
+        }
+      },
+      "id": 4,
+      "name": "Clock",
+      "parent": 3,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "bottom",
+          "panel": true,
+          "size": 1.75,
+          "text": "POWER BOTH RELAYS   >   REACH THE AIRLOCK"
+        }
+      },
+      "id": 5,
+      "name": "Controls",
+      "parent": 3,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 6,
+      "name": "Hull",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 7,
+      "name": "Freight",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 8,
+      "name": "Power switches",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 9,
+      "name": "Maintenance drones",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#23394b",
+          "layer": -10,
+          "shape": "deck"
+        }
+      },
+      "id": 10,
+      "name": "Module 1",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        9.6,
+        1.0
+      ],
+      "translation": [
+        -6.4,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#213345",
+          "layer": -10,
+          "shape": "deck"
+        }
+      },
+      "id": 11,
+      "name": "Module 2",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        9.6,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#253749",
+          "layer": -10,
+          "shape": "deck"
+        }
+      },
+      "id": 12,
+      "name": "Module 3",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        9.6,
+        1.0
+      ],
+      "translation": [
+        6.4,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 14,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        -6.4,
+        -4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 15,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        -6.4,
+        4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 16,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        -4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 17,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 18,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        6.4,
+        -4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 19,
+      "name": "Edge rail",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1.0
+      ],
+      "translation": [
+        6.4,
+        4.92,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 20,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1.0
+      ],
+      "translation": [
+        -9.76,
+        -2.46,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 21,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1.0
+      ],
+      "translation": [
+        -9.76,
+        2.46,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 22,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1.0
+      ],
+      "translation": [
+        9.76,
+        -2.46,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#627e93",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 23,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1.0
+      ],
+      "translation": [
+        9.76,
+        2.46,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.33,
+            2.95
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 24,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        5.9,
+        0.66,
+        1.0
+      ],
+      "translation": [
+        -3.2,
+        -1.85,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.33,
+            0.68
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 25,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        1.36,
+        0.66,
+        1.0
+      ],
+      "translation": [
+        -3.2,
+        4.12,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.33,
+            2.95
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 26,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        5.9,
+        0.66,
+        1.0
+      ],
+      "translation": [
+        3.2,
+        1.85,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.33,
+            0.68
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 27,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.70710677,
+        0.70710677
+      ],
+      "scale": [
+        1.36,
+        0.66,
+        1.0
+      ],
+      "translation": [
+        3.2,
+        -4.12,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            2.31,
+            0.31
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 28,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.62,
+        0.62,
+        1.0
+      ],
+      "translation": [
+        -7.31,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            2.29,
+            0.32
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 29,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.58,
+        0.64,
+        1.0
+      ],
+      "translation": [
+        0.92,
+        0.04,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            1.61,
+            0.32
+          ]
+        },
+        "sprite": {
+          "color": "#6d8ca0",
+          "layer": 3,
+          "shape": "bulkhead"
+        }
+      },
+      "id": 30,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.22,
+        0.64,
+        1.0
+      ],
+      "translation": [
+        7.99,
+        -0.32,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#d98743",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 31,
+      "name": "Cargo 1",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -8.28,
+        -3.44,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 32,
+      "name": "Cargo 2",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -6.96,
+        -3.44,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 33,
+      "name": "Cargo 3",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -8.28,
+        -2.12,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5471999999999999,
+            0.5471999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#62889a",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 34,
+      "name": "Cargo 4",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.14,
+        1.14,
+        1.0
+      ],
+      "translation": [
+        -5.95,
+        1.28,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 35,
+      "name": "Cargo 5",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -1.85,
+        -3.48,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#9766b6",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 36,
+      "name": "Cargo 6",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -1.85,
+        -2.16,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#7162a9",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 37,
+      "name": "Cargo 7",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        -0.53,
+        -3.48,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 38,
+      "name": "Cargo 8",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        1.7,
+        1.29,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 39,
+      "name": "Cargo 9",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        8.47,
+        -3.64,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#349788",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 40,
+      "name": "Cargo 10",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        8.47,
+        -2.32,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#349788",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 41,
+      "name": "Cargo 11",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        7.15,
+        -3.64,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#465872",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 42,
+      "name": "Cargo 12",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        5.08,
+        3.75,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        },
+        "sprite": {
+          "color": "#5583a8",
+          "layer": 3,
+          "shape": "cargo"
+        }
+      },
+      "id": 43,
+      "name": "Cargo 13",
+      "parent": 7,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.0
+      ],
+      "translation": [
+        5.08,
+        2.43,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 50,
+      "name": "Circuit 1",
+      "parent": 8,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "audio": {
+          "clip": "click",
+          "own_events": true,
+          "pitch": 1.05,
+          "trigger": "activate"
+        },
+        "script": {
+          "file": "scripts/02-relay-51.rs",
+          "params": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sprite": {
+          "color": "#ffbc42",
+          "layer": 2,
+          "shape": "relay"
+        },
+        "trigger": {
+          "channel": 1,
+          "radius": 0.63,
+          "requires": 0
+        }
+      },
+      "id": 51,
+      "name": "Relay 1",
+      "parent": 50,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.8,
+        1.8,
+        1.0
+      ],
+      "translation": [
+        -4.72,
+        -2.94,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.23,
+            1.24
+          ]
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        },
+        "sprite": {
+          "color": "#ffbc42",
+          "layer": 4,
+          "shape": "field"
+        }
+      },
+      "id": 52,
+      "name": "Energy lock 1",
+      "parent": 50,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.64,
+        2.46,
+        1.0
+      ],
+      "translation": [
+        -3.2,
+        2.28,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "particles": {
+          "color": "#ffbc42",
+          "fade": "#acebff",
+          "lifetime": 0.91,
+          "preset": "fireflies",
+          "radius": 0.68,
+          "rate": 12,
+          "seed": 57,
+          "size": 0.094,
+          "speed": 0.3
+        },
+        "receiver": {
+          "channel": 1
+        }
+      },
+      "id": 53,
+      "name": "Activated 1",
+      "parent": 50,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -4.72,
+        -2.94,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "world",
+          "color": "#ffbc42",
+          "panel": false,
+          "size": 1.5,
+          "text": "01"
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        }
+      },
+      "id": 54,
+      "name": "Number 1",
+      "parent": 50,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -4.72,
+        -1.8,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "receiver": {
+          "channel": 1
+        },
+        "sprite": {
+          "color": "#61f5e5",
+          "layer": 5,
+          "shape": "orb"
+        }
+      },
+      "id": 55,
+      "name": "Green light 1",
+      "parent": 50,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        1.0
+      ],
+      "translation": [
+        -4.72,
+        -2.94,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {},
+      "id": 60,
+      "name": "Circuit 2",
+      "parent": 8,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "audio": {
+          "clip": "click",
+          "own_events": true,
+          "pitch": 1.3,
+          "trigger": "activate"
+        },
+        "script": {
+          "file": "scripts/02-relay-61.rs",
+          "params": [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sprite": {
+          "color": "#bb9bff",
+          "layer": 2,
+          "shape": "relay"
+        },
+        "trigger": {
+          "channel": 2,
+          "radius": 0.63,
+          "requires": 1
+        }
+      },
+      "id": 61,
+      "name": "Relay 2",
+      "parent": 60,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.8,
+        1.8,
+        1.0
+      ],
+      "translation": [
+        0.87,
+        3.16,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.23,
+            1.24
+          ]
+        },
+        "receiver": {
+          "channel": 2,
+          "show_when_on": false
+        },
+        "sprite": {
+          "color": "#bb9bff",
+          "layer": 4,
+          "shape": "field"
+        }
+      },
+      "id": 62,
+      "name": "Energy lock 2",
+      "parent": 60,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.64,
+        2.46,
+        1.0
+      ],
+      "translation": [
+        3.2,
+        -2.28,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "particles": {
+          "color": "#bb9bff",
+          "fade": "#acebff",
+          "lifetime": 0.91,
+          "preset": "fireflies",
+          "radius": 0.68,
+          "rate": 12,
+          "seed": 58,
+          "size": 0.094,
+          "speed": 0.3
+        },
+        "receiver": {
+          "channel": 2
+        }
+      },
+      "id": 63,
+      "name": "Activated 2",
+      "parent": 60,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.87,
+        3.16,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "world",
+          "color": "#bb9bff",
+          "panel": false,
+          "size": 1.5,
+          "text": "02"
+        },
+        "receiver": {
+          "channel": 2,
+          "show_when_on": false
+        }
+      },
+      "id": 64,
+      "name": "Number 2",
+      "parent": 60,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.87,
+        4.3,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "receiver": {
+          "channel": 2
+        },
+        "sprite": {
+          "color": "#61f5e5",
+          "layer": 5,
+          "shape": "orb"
+        }
+      },
+      "id": 65,
+      "name": "Green light 2",
+      "parent": 60,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        1.0
+      ],
+      "translation": [
+        0.87,
+        3.16,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "sprite": {
+          "color": "#61f5e5",
+          "layer": 2,
+          "shape": "airlock"
+        },
+        "trigger": {
+          "channel": 3,
+          "radius": 0.64,
+          "requires": 2
+        }
+      },
+      "id": 70,
+      "name": "Docking bay",
+      "parent": 8,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.96,
+        1.96,
+        1.0
+      ],
+      "translation": [
+        7.78,
+        2.54,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "file": "scripts/02-relay-71.rs",
+          "params": [
+            1.66,
+            0.4,
+            1.7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sprite": {
+          "color": "#ff456a",
+          "layer": 6,
+          "shape": "sentry"
+        }
+      },
+      "id": 71,
+      "name": "Watcher 1",
+      "parent": 9,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1.0
+      ],
+      "translation": [
+        -6.3,
+        -1.22,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "file": "scripts/02-relay-72.rs",
+          "params": [
+            2.1,
+            2.5,
+            1.31,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sprite": {
+          "color": "#ff456a",
+          "layer": 6,
+          "shape": "sentry"
+        }
+      },
+      "id": 72,
+      "name": "Watcher 2",
+      "parent": 9,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1.0
+      ],
+      "translation": [
+        -0.56,
+        1.43,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "file": "scripts/02-relay-73.rs",
+          "params": [
+            1.48,
+            0.25,
+            0.0,
+            2.73,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "sprite": {
+          "color": "#ff456a",
+          "layer": 6,
+          "shape": "sentry"
+        }
+      },
+      "id": 73,
+      "name": "Watcher 3",
+      "parent": 9,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1.0
+      ],
+      "translation": [
+        4.93,
+        -0.86,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "world",
+          "color": "#61f5e5",
+          "panel": false,
+          "size": 1.5,
+          "text": "EXIT"
+        }
+      },
+      "id": 74,
+      "name": "Exit sign",
+      "parent": 70,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.67,
+        0.0
+      ],
+      "visible": true
+    }
+  ],
+  "revision": 0,
+  "version": 1
+}

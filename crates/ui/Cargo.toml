@@ -1,0 +1,10 @@
+[package]
+name = "kestrel-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true
+unicode-segmentation = "1.14"

@@ -1,0 +1,14 @@
+{
+  "base_revision": 0,
+  "ops": [
+    {
+      "op": "set_component",
+      "id": 8,
+      "key": "script",
+      "value": {
+        "preset": "patrol",
+        "params": [1.2, 0, 0.6, 0, 0.18, 0, 0, 0]
+      }
+    }
+  ]
+}

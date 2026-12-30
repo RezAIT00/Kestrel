@@ -1,0 +1,18 @@
+[package]
+name = "kestrel-input"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+readme = "README.md"
+
+[features]
+default = []
+miniquad = ["dep:miniquad", "dep:winapi"]
+
+[dependencies]
+glam.workspace = true
+miniquad = { workspace = true, optional = true }
+
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3.9", features = ["xinput"], optional = true }

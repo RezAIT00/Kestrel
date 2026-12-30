@@ -1,0 +1,14 @@
+[package]
+name = "kestrel-tiles"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true
+serde_json = { workspace = true, optional = true }
+
+[features]
+default = ["tiled"]
+tiled = ["dep:serde_json"]

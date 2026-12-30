@@ -1,0 +1,178 @@
+{
+  "actions": [
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 6
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          -1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 6
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 12
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 111
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 6
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 59
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 6
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 107
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 12
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 83
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 12
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 93
+    },
+    {
+      "input": {
+        "action": true,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 12
+    },
+    {
+      "input": {
+        "action": false,
+        "axis": [
+          1.0,
+          0.0
+        ],
+        "target": null
+      },
+      "ticks": 26
+    }
+  ],
+  "expect": {
+    "collected": 10,
+    "complete": true,
+    "max_hits": 0,
+    "min_score": 100,
+    "positions": [
+      {
+        "id": 3,
+        "position": [
+          58.306644439697266,
+          6.493000030517578,
+          0.0
+        ],
+        "tolerance": 0.02500000037252903
+      }
+    ]
+  },
+  "revision": 0,
+  "scene": "Sunstep",
+  "version": 1
+}

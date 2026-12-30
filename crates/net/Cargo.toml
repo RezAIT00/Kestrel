@@ -1,0 +1,8 @@
+[package]
+name = "kestrel-net"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Bounded game networking, prediction, rollback, snapshots and native UDP for Kestrel"
+readme = "README.md"

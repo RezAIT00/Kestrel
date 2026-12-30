@@ -1,0 +1,12 @@
+[package]
+name = "kestrel-audio"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3.9", features = ["mmeapi"] }

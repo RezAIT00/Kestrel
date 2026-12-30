@@ -1,0 +1,7967 @@
+{
+  "name": "Flux Vault",
+  "next_id": 255,
+  "nodes": [
+    {
+      "components": {
+        "objective": {
+          "channel": 2,
+          "limit_ticks": 5400,
+          "lose": "LINK LOST",
+          "max_hits": 3,
+          "show_counter": false,
+          "win": "VAULT ONLINE"
+        },
+        "world": {
+          "ambient": "#8394af",
+          "bloom": 0.42,
+          "contrast": 1.045,
+          "distance": 35,
+          "fog": 0.012,
+          "gravity": 21,
+          "horizon": "#ffc18c",
+          "pitch": 47,
+          "radar": true,
+          "saturation": 1.12,
+          "shadows": true,
+          "sky": "#25497b",
+          "stars": true,
+          "strength": 3.5,
+          "sun": "#ffe1b6",
+          "sun_direction": [
+            0.55,
+            -1,
+            -0.36
+          ],
+          "target": [
+            0,
+            1,
+            -0.6
+          ],
+          "threshold": 0.69,
+          "vignette": 0.37,
+          "yaw": 27
+        }
+      },
+      "id": 1,
+      "name": "Flux Vault",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "pilot"
+        },
+        "player": {
+          "acceleration": 55,
+          "bounds": [
+            -10.15,
+            -11.55,
+            10.15,
+            10.6
+          ],
+          "eye_height": 1.58,
+          "ground_snap": 0.28,
+          "height": 1.8,
+          "jump_speed": 7.5,
+          "max_slope": 46,
+          "movement": "walk",
+          "radius": 0.32,
+          "speed": 5.7,
+          "step_height": 0.32,
+          "view_distance": 0,
+          "view_fov": 68,
+          "view_pitch": 2
+        }
+      },
+      "id": 2,
+      "name": "Explorer",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        1.18
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        8.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "top_left",
+          "color": "#fff0ad",
+          "size": 2,
+          "text": "{collected}/{total}   {remaining}S   HP {lives}"
+        }
+      },
+      "id": 3,
+      "name": "Status",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "audio": {
+          "clip": "laser",
+          "own_events": true,
+          "pitch": 0.43,
+          "trigger": "activate"
+        },
+        "trigger": {
+          "channel": 1,
+          "min_collected": 4,
+          "radius": 20
+        }
+      },
+      "id": 4,
+      "name": "Gate relay",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "top_left",
+          "color": "#bffbff",
+          "offset": [
+            0,
+            37
+          ],
+          "size": 2,
+          "text": "FIND FOUR CELLS"
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        }
+      },
+      "id": 5,
+      "name": "Charging",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "top_left",
+          "color": "#60ffdb",
+          "offset": [
+            0,
+            37
+          ],
+          "size": 2,
+          "text": "ENTER THE GATE"
+        },
+        "receiver": {
+          "channel": 1
+        }
+      },
+      "id": 6,
+      "name": "Return",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "label": {
+          "anchor": "world",
+          "color": "#51ffbb",
+          "size": 1.6,
+          "text": "EXIT"
+        },
+        "receiver": {
+          "channel": 1
+        },
+        "trigger": {
+          "channel": 2,
+          "radius": 0.95,
+          "requires": 1
+        }
+      },
+      "id": 7,
+      "name": "Extraction",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        1.25,
+        -10.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-8.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 8,
+      "name": "Launch deck",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        21.6,
+        0.76,
+        24.0
+      ],
+      "translation": [
+        0.0,
+        -0.38,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-9.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 9,
+      "name": "Perimeter armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.62,
+        2.1,
+        24.0
+      ],
+      "translation": [
+        -10.78,
+        1.05,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.9,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 10,
+      "name": "Guard rail",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.7,
+        0.1,
+        24.0
+      ],
+      "translation": [
+        -10.78,
+        2.13,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 11,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -10.29,
+        1.23,
+        -9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 12,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -10.29,
+        1.23,
+        -4.6
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 13,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -10.29,
+        1.23,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 14,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -10.29,
+        1.23,
+        4.6
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 15,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -10.29,
+        1.23,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 16,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        -9.93,
+        0.0,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 17,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        -9.93,
+        4.17,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 18,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        -9.93,
+        0.0,
+        -2.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 19,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        -9.93,
+        4.17,
+        -2.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 20,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        -9.93,
+        0.0,
+        4.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 21,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        -9.93,
+        4.17,
+        4.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 22,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        -9.93,
+        0.0,
+        10.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 23,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        -9.93,
+        4.17,
+        10.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 24,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        18.0,
+        3.4
+      ],
+      "translation": [
+        -16.0,
+        4.0,
+        -24.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 25,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -16.0,
+        13.3,
+        -24.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 26,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        11.0,
+        3.4
+      ],
+      "translation": [
+        -20.0,
+        0.5,
+        -19.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 27,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -20.0,
+        6.3,
+        -19.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 28,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        4.0,
+        3.4
+      ],
+      "translation": [
+        -17.0,
+        -3.0,
+        -15.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 29,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -17.0,
+        -0.7,
+        -15.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 30,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        12.0,
+        3.4
+      ],
+      "translation": [
+        -21.0,
+        1.0,
+        -11.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 31,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -21.0,
+        7.3,
+        -11.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 32,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        5.0,
+        3.4
+      ],
+      "translation": [
+        -18.0,
+        -2.5,
+        -7.4
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 33,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -18.0,
+        0.3,
+        -7.4
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 34,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        13.0,
+        3.4
+      ],
+      "translation": [
+        -22.0,
+        1.5,
+        -3.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 35,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -22.0,
+        8.3,
+        -3.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 36,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        6.0,
+        3.4
+      ],
+      "translation": [
+        -19.0,
+        -2.0,
+        0.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 37,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -19.0,
+        1.3,
+        0.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 38,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        14.0,
+        3.4
+      ],
+      "translation": [
+        -16.0,
+        2.0,
+        5.05
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 39,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -16.0,
+        9.3,
+        5.05
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 40,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        7.0,
+        3.4
+      ],
+      "translation": [
+        -20.0,
+        -1.5,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 41,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -20.0,
+        2.3,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 42,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        15.0,
+        3.4
+      ],
+      "translation": [
+        -17.0,
+        2.5,
+        13.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 43,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -17.0,
+        10.3,
+        13.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 44,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        8.0,
+        3.4
+      ],
+      "translation": [
+        -21.0,
+        -1.0,
+        17.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 45,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -21.0,
+        3.3,
+        17.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 46,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        16.0,
+        3.4
+      ],
+      "translation": [
+        -18.0,
+        3.0,
+        21.65
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 47,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -18.0,
+        11.3,
+        21.65
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 48,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        9.0,
+        3.4
+      ],
+      "translation": [
+        -22.0,
+        -0.5,
+        25.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 49,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        -22.0,
+        4.3,
+        25.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-50.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 50,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        15.0,
+        5.0
+      ],
+      "translation": [
+        -3.3,
+        2.5,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 51,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -3.3,
+        11.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 52,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -3.3,
+        12.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-53.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 53,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        11.0,
+        5.0
+      ],
+      "translation": [
+        -7.4,
+        0.5,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 54,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -7.4,
+        7.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 55,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -7.4,
+        8.25,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-56.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 56,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        7.0,
+        5.0
+      ],
+      "translation": [
+        -11.5,
+        -1.5,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 57,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -11.5,
+        3.0,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 58,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -11.5,
+        4.25,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-59.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 59,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        14.0,
+        5.0
+      ],
+      "translation": [
+        -15.6,
+        2.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 60,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -15.6,
+        10.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 61,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -15.6,
+        11.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-62.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 62,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        10.0,
+        5.0
+      ],
+      "translation": [
+        -19.7,
+        0.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 63,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -19.7,
+        6.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 64,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -19.7,
+        7.25,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-65.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 65,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        17.0,
+        5.0
+      ],
+      "translation": [
+        -23.8,
+        3.5,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 66,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -23.8,
+        13.0,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 67,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -23.8,
+        14.25,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-68.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 68,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        13.0,
+        5.0
+      ],
+      "translation": [
+        -27.9,
+        1.5,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 69,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        -27.9,
+        9.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 70,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        -27.9,
+        10.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 71,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -3.65,
+        0.0,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 72,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        -3.033,
+        2.71,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 73,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        -3.65,
+        0.055,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 74,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -3.65,
+        0.0,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 75,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        -3.033,
+        2.71,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 76,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        -3.65,
+        0.055,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 77,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -3.65,
+        0.0,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 78,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        -3.033,
+        2.71,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 79,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        -3.65,
+        0.055,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.64,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 80,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        -2.25,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 81,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.028,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        -2.39,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 82,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.028,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        -2.53,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-83.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 83,
+      "name": "Bridge armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.2,
+        2.04,
+        3.5
+      ],
+      "translation": [
+        -4.45,
+        1.02,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 84,
+      "name": "Hazard stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.24,
+        0.29,
+        3.52
+      ],
+      "translation": [
+        -4.45,
+        1.68,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 85,
+      "name": "Shield edge",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.27,
+        0.09,
+        3.55
+      ],
+      "translation": [
+        -4.45,
+        2.07,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.05,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 86,
+      "name": "Relay window",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.76,
+        0.17,
+        0.04
+      ],
+      "translation": [
+        -4.45,
+        1.27,
+        0.757
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-87.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 87,
+      "name": "Bridge armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.2,
+        2.04,
+        3.5
+      ],
+      "translation": [
+        -4.45,
+        1.02,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 88,
+      "name": "Hazard stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.24,
+        0.29,
+        3.52
+      ],
+      "translation": [
+        -4.45,
+        1.68,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 89,
+      "name": "Shield edge",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.27,
+        0.09,
+        3.55
+      ],
+      "translation": [
+        -4.45,
+        2.07,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.05,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 90,
+      "name": "Relay window",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.76,
+        0.17,
+        0.04
+      ],
+      "translation": [
+        -4.45,
+        1.27,
+        8.457
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff9655",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 91,
+      "name": "Transfer line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        -0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        0.48,
+        1.05
+      ],
+      "translation": [
+        -6.73,
+        0.034,
+        -7.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff9655",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 92,
+      "name": "Transfer line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.05,
+        0.48,
+        1.05
+      ],
+      "translation": [
+        -6.73,
+        0.034,
+        8.95
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-93.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 93,
+      "name": "Rear fence",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        7.9,
+        2.0,
+        0.59
+      ],
+      "translation": [
+        -6.8,
+        1.0,
+        -11.68
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            1.42,
+            1.42
+          ]
+        },
+        "mesh": {
+          "metallic": 0.44,
+          "shape": "pylon"
+        }
+      },
+      "id": 94,
+      "name": "Bulkhead",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        1.47,
+        2.0
+      ],
+      "translation": [
+        -5.97,
+        0.0,
+        -9.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 95,
+      "name": "Cross member",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.16504793,
+        0.9862855
+      ],
+      "scale": [
+        4.1,
+        0.62,
+        0.89
+      ],
+      "translation": [
+        -4.12,
+        4.38,
+        -9.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 96,
+      "name": "Power cable",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.16504793,
+        0.9862855
+      ],
+      "scale": [
+        4.15,
+        0.08,
+        0.09
+      ],
+      "translation": [
+        -4.12,
+        4.67,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-97.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 97,
+      "name": "Perimeter armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.62,
+        2.1,
+        24.0
+      ],
+      "translation": [
+        10.78,
+        1.05,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.9,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 98,
+      "name": "Guard rail",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.7,
+        0.1,
+        24.0
+      ],
+      "translation": [
+        10.78,
+        2.13,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 99,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        10.29,
+        1.23,
+        -9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 100,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        10.29,
+        1.23,
+        -4.6
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 101,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        10.29,
+        1.23,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 102,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        10.29,
+        1.23,
+        4.6
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "shape": "conduit"
+        }
+      },
+      "id": 103,
+      "name": "Heat exchangers",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        10.29,
+        1.23,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 104,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        9.93,
+        0.0,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 105,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        9.93,
+        4.17,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 106,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        9.93,
+        0.0,
+        -2.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 107,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        9.93,
+        4.17,
+        -2.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 108,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        9.93,
+        0.0,
+        4.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 109,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        9.93,
+        4.17,
+        4.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.65,
+            0.65
+          ]
+        },
+        "mesh": {
+          "metallic": 0.32,
+          "shape": "pylon"
+        }
+      },
+      "id": 110,
+      "name": "Support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.89,
+        0.86,
+        0.89
+      ],
+      "translation": [
+        9.93,
+        0.0,
+        10.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 111,
+      "name": "Cap beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.36,
+        0.065,
+        1.36
+      ],
+      "translation": [
+        9.93,
+        4.17,
+        10.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 112,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        10.0,
+        3.4
+      ],
+      "translation": [
+        16.0,
+        0.0,
+        -24.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 113,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        16.0,
+        5.3,
+        -24.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 114,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        18.0,
+        3.4
+      ],
+      "translation": [
+        20.0,
+        4.0,
+        -19.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 115,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        20.0,
+        13.3,
+        -19.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 116,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        11.0,
+        3.4
+      ],
+      "translation": [
+        17.0,
+        0.5,
+        -15.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 117,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        17.0,
+        6.3,
+        -15.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 118,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        4.0,
+        3.4
+      ],
+      "translation": [
+        21.0,
+        -3.0,
+        -11.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 119,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        21.0,
+        -0.7,
+        -11.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 120,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        12.0,
+        3.4
+      ],
+      "translation": [
+        18.0,
+        1.0,
+        -7.4
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 121,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        18.0,
+        7.3,
+        -7.4
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 122,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        5.0,
+        3.4
+      ],
+      "translation": [
+        22.0,
+        -2.5,
+        -3.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 123,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        22.0,
+        0.3,
+        -3.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 124,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        13.0,
+        3.4
+      ],
+      "translation": [
+        19.0,
+        1.5,
+        0.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 125,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        19.0,
+        8.3,
+        0.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 126,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        6.0,
+        3.4
+      ],
+      "translation": [
+        16.0,
+        -2.0,
+        5.05
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 127,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        16.0,
+        1.3,
+        5.05
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 128,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        14.0,
+        3.4
+      ],
+      "translation": [
+        20.0,
+        2.0,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 129,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        20.0,
+        9.3,
+        9.2
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 130,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        7.0,
+        3.4
+      ],
+      "translation": [
+        17.0,
+        -1.5,
+        13.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 131,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        17.0,
+        2.3,
+        13.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 132,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        15.0,
+        3.4
+      ],
+      "translation": [
+        21.0,
+        2.5,
+        17.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 133,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        21.0,
+        10.3,
+        17.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 134,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        8.0,
+        3.4
+      ],
+      "translation": [
+        18.0,
+        -1.0,
+        21.65
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 135,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        18.0,
+        3.3,
+        21.65
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 136,
+      "name": "Skyline",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        16.0,
+        3.4
+      ],
+      "translation": [
+        22.0,
+        3.0,
+        25.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 137,
+      "name": "Roof lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        0.1,
+        3.45
+      ],
+      "translation": [
+        22.0,
+        11.3,
+        25.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-138.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 138,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        17.0,
+        5.0
+      ],
+      "translation": [
+        3.3,
+        3.5,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 139,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        3.3,
+        13.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 140,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        3.3,
+        14.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-141.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 141,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        13.0,
+        5.0
+      ],
+      "translation": [
+        7.4,
+        1.5,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 142,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        7.4,
+        9.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 143,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        7.4,
+        10.25,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-144.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 144,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        9.0,
+        5.0
+      ],
+      "translation": [
+        11.5,
+        -0.5,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 145,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        11.5,
+        5.0,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 146,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        11.5,
+        6.25,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-147.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 147,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        16.0,
+        5.0
+      ],
+      "translation": [
+        15.6,
+        3.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 148,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        15.6,
+        12.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 149,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        15.6,
+        13.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-150.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 150,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        12.0,
+        5.0
+      ],
+      "translation": [
+        19.7,
+        1.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 151,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        19.7,
+        8.0,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 152,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        19.7,
+        9.25,
+        -26.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-153.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 153,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        8.0,
+        5.0
+      ],
+      "translation": [
+        23.8,
+        -1.0,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 154,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        23.8,
+        4.0,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 155,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        23.8,
+        5.25,
+        -30.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "material": {
+          "file": "materials/03-vault-156.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 156,
+      "name": "Far station",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.5,
+        15.0,
+        5.0
+      ],
+      "translation": [
+        27.9,
+        2.5,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 157,
+      "name": "Transmitter",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.085,
+        2.5,
+        0.085
+      ],
+      "translation": [
+        27.9,
+        11.0,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 158,
+      "name": "Beacon",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "translation": [
+        27.9,
+        12.25,
+        -22.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 159,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        3.65,
+        0.0,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 160,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        3.033,
+        2.71,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 161,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        3.65,
+        0.055,
+        9.9
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 162,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        3.65,
+        0.0,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 163,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        3.033,
+        2.71,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 164,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        3.65,
+        0.055,
+        3.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.69,
+            0.69
+          ]
+        },
+        "mesh": {
+          "metallic": 0.4,
+          "roughness": 0.47,
+          "shape": "pylon"
+        }
+      },
+      "id": 165,
+      "name": "Arc column",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        3.65,
+        0.0,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 166,
+      "name": "Power line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.035,
+        0.53,
+        0.086
+      ],
+      "translation": [
+        3.033,
+        2.71,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 167,
+      "name": "Column footing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.69,
+        0.11,
+        1.69
+      ],
+      "translation": [
+        3.65,
+        0.055,
+        -4.35
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.64,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 168,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        2.25,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 169,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.028,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        2.39,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 170,
+      "name": "Runway",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.028,
+        0.023,
+        14.4
+      ],
+      "translation": [
+        2.53,
+        0.014,
+        3.8
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-171.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 171,
+      "name": "Bridge armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.2,
+        2.04,
+        3.5
+      ],
+      "translation": [
+        4.45,
+        1.02,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 172,
+      "name": "Hazard stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.24,
+        0.29,
+        3.52
+      ],
+      "translation": [
+        4.45,
+        1.68,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 173,
+      "name": "Shield edge",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.27,
+        0.09,
+        3.55
+      ],
+      "translation": [
+        4.45,
+        2.07,
+        -1.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.05,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 174,
+      "name": "Relay window",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.76,
+        0.17,
+        0.04
+      ],
+      "translation": [
+        4.45,
+        1.27,
+        0.757
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-175.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 175,
+      "name": "Bridge armour",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.2,
+        2.04,
+        3.5
+      ],
+      "translation": [
+        4.45,
+        1.02,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 176,
+      "name": "Hazard stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.24,
+        0.29,
+        3.52
+      ],
+      "translation": [
+        4.45,
+        1.68,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 177,
+      "name": "Shield edge",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.27,
+        0.09,
+        3.55
+      ],
+      "translation": [
+        4.45,
+        2.07,
+        6.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.05,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 178,
+      "name": "Relay window",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.76,
+        0.17,
+        0.04
+      ],
+      "translation": [
+        4.45,
+        1.27,
+        8.457
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff9655",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 179,
+      "name": "Transfer line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.70710677,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.05,
+        0.48,
+        1.05
+      ],
+      "translation": [
+        6.73,
+        0.034,
+        -7.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff9655",
+          "glow": 0.54,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 180,
+      "name": "Transfer line",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.05,
+        0.48,
+        1.05
+      ],
+      "translation": [
+        6.73,
+        0.034,
+        8.95
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-181.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 181,
+      "name": "Rear fence",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        7.9,
+        2.0,
+        0.59
+      ],
+      "translation": [
+        6.8,
+        1.0,
+        -11.68
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            1.42,
+            1.42
+          ]
+        },
+        "mesh": {
+          "metallic": 0.44,
+          "shape": "pylon"
+        }
+      },
+      "id": 182,
+      "name": "Bulkhead",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.0,
+        1.47,
+        2.0
+      ],
+      "translation": [
+        5.97,
+        0.0,
+        -9.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 183,
+      "name": "Cross member",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.16504793,
+        0.9862855
+      ],
+      "scale": [
+        4.1,
+        0.62,
+        0.89
+      ],
+      "translation": [
+        4.12,
+        4.38,
+        -9.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 184,
+      "name": "Power cable",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.16504793,
+        0.9862855
+      ],
+      "scale": [
+        4.15,
+        0.08,
+        0.09
+      ],
+      "translation": [
+        4.12,
+        4.67,
+        -9.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 185,
+      "name": "Transit gantry",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        7.2,
+        0.48,
+        1.2
+      ],
+      "translation": [
+        0.0,
+        4.77,
+        3.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 186,
+      "name": "Header lamp",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.95,
+        0.12,
+        0.3
+      ],
+      "translation": [
+        0.0,
+        4.48,
+        3.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 187,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        -2.91,
+        4.21,
+        3.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 188,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        -2.91,
+        4.2,
+        3.73
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 189,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        2.91,
+        4.21,
+        3.16
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 190,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        2.91,
+        4.2,
+        3.73
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 191,
+      "name": "Transit gantry",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        7.2,
+        0.48,
+        1.2
+      ],
+      "translation": [
+        0.0,
+        4.77,
+        -4.36
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 192,
+      "name": "Header lamp",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.95,
+        0.12,
+        0.3
+      ],
+      "translation": [
+        0.0,
+        4.48,
+        -4.36
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 193,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        -2.91,
+        4.21,
+        -4.36
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 194,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        -2.91,
+        4.2,
+        -3.79
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 195,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        2.91,
+        4.21,
+        -4.36
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 196,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        2.91,
+        4.2,
+        -3.79
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 197,
+      "name": "Transit gantry",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        7.2,
+        0.48,
+        1.2
+      ],
+      "translation": [
+        0.0,
+        4.77,
+        9.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.75,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 198,
+      "name": "Header lamp",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.95,
+        0.12,
+        0.3
+      ],
+      "translation": [
+        0.0,
+        4.48,
+        9.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 199,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        -2.91,
+        4.21,
+        9.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 200,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        -2.91,
+        4.2,
+        10.48
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#dce0d9",
+          "shape": "cube"
+        }
+      },
+      "id": 201,
+      "name": "Brace",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.46,
+        0.46,
+        1.12
+      ],
+      "translation": [
+        2.91,
+        4.21,
+        9.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ff6824",
+          "shape": "cube"
+        }
+      },
+      "id": 202,
+      "name": "Brace trim",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.36650088,
+        0.9304177
+      ],
+      "scale": [
+        1.2,
+        0.18,
+        0.06
+      ],
+      "translation": [
+        2.91,
+        4.2,
+        10.48
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-203.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 203,
+      "name": "Vault stair",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.61,
+        0.21,
+        0.64
+      ],
+      "translation": [
+        0.0,
+        0.105,
+        -3.85
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.85,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 204,
+      "name": "Stair nosing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.65,
+        0.063,
+        0.032
+      ],
+      "translation": [
+        0.0,
+        0.165,
+        -3.532
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-205.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 205,
+      "name": "Vault stair",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.61,
+        0.42,
+        0.64
+      ],
+      "translation": [
+        0.0,
+        0.21,
+        -4.49
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.85,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 206,
+      "name": "Stair nosing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.65,
+        0.063,
+        0.032
+      ],
+      "translation": [
+        0.0,
+        0.375,
+        -4.172
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-207.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 207,
+      "name": "Vault stair",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.61,
+        0.63,
+        0.64
+      ],
+      "translation": [
+        0.0,
+        0.315,
+        -5.13
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 0.85,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 208,
+      "name": "Stair nosing",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.65,
+        0.063,
+        0.032
+      ],
+      "translation": [
+        0.0,
+        0.585,
+        -4.812
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "material": {
+          "file": "materials/03-vault-209.material.json"
+        },
+        "mesh": {
+          "shape": "cube"
+        }
+      },
+      "id": 209,
+      "name": "Vault platform",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        5.61,
+        0.63,
+        6.55
+      ],
+      "translation": [
+        0.0,
+        0.315,
+        -8.725
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 210,
+      "name": "Landing stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.086,
+        0.023,
+        6.5
+      ],
+      "translation": [
+        -2.48,
+        0.647,
+        -8.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.42,
+            0.53
+          ]
+        },
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 211,
+      "name": "Gate support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.82,
+        2.32,
+        1.06
+      ],
+      "translation": [
+        -2.32,
+        1.64,
+        -9.38
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 212,
+      "name": "Landing stripe",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.086,
+        0.023,
+        6.5
+      ],
+      "translation": [
+        2.48,
+        0.647,
+        -8.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            0.42,
+            0.53
+          ]
+        },
+        "mesh": {
+          "color": "#182641",
+          "shape": "cube"
+        }
+      },
+      "id": 213,
+      "name": "Gate support",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.82,
+        2.32,
+        1.06
+      ],
+      "translation": [
+        2.32,
+        1.64,
+        -9.38
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "metallic": 0.52,
+          "roughness": 0.51,
+          "shape": "iris"
+        }
+      },
+      "id": 214,
+      "name": "Iris",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.09,
+        1.09,
+        1.09
+      ],
+      "translation": [
+        0.0,
+        2.28,
+        -9.33
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.8,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 215,
+      "name": "Iris filament",
+      "parent": null,
+      "rotation": [
+        0.70710677,
+        0.0,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        2.11,
+        2.11,
+        2.11
+      ],
+      "translation": [
+        0.0,
+        2.28,
+        -8.91
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.8,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 216,
+      "name": "Iris filament",
+      "parent": null,
+      "rotation": [
+        0.70710677,
+        0.0,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        1.94,
+        1.94,
+        1.94
+      ],
+      "translation": [
+        0.0,
+        2.28,
+        -9.11
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#29e7ff",
+          "glow": 1.8,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 217,
+      "name": "Iris filament",
+      "parent": null,
+      "rotation": [
+        0.70710677,
+        0.0,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        2.85,
+        2.85,
+        2.85
+      ],
+      "translation": [
+        0.0,
+        2.28,
+        -9.12
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "blocker": {
+          "half_extents": [
+            2.25,
+            0.21
+          ]
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        }
+      },
+      "id": 218,
+      "name": "Shield interlock",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        2.35,
+        -9.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#e85422",
+          "glow": 0.24,
+          "opacity": 0.62,
+          "shape": "cylinder"
+        }
+      },
+      "id": 219,
+      "name": "Shield",
+      "parent": 218,
+      "rotation": [
+        0.70710677,
+        0.0,
+        0.0,
+        0.70710677
+      ],
+      "scale": [
+        4.0,
+        0.064,
+        4.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 220,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.754995,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        -1.45,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 221,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.258466,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        -1.16,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 222,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.601722,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        -0.87,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 223,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.828107,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        -0.58,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 224,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.957727,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        -0.29,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 225,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        4.0,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 226,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.957727,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        0.29,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 227,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.828107,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        0.58,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 228,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.601722,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        0.87,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 229,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.258466,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        1.16,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ff6824",
+          "glow": 0.8,
+          "receive": false,
+          "shape": "cube",
+          "unlit": true
+        }
+      },
+      "id": 230,
+      "name": "Laser",
+      "parent": 218,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.754995,
+        0.029,
+        0.05
+      ],
+      "translation": [
+        0.0,
+        1.45,
+        0.04
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "light": {
+          "color": "#29e7ff",
+          "intensity": 36,
+          "range": 8
+        }
+      },
+      "id": 231,
+      "name": "Field glow",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        2.0,
+        -8.1
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "metallic": 0.38,
+          "shape": "cradle"
+        }
+      },
+      "id": 232,
+      "name": "Charging base",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb22d",
+          "glow": 1.65,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 233,
+      "name": "Charge indicator",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "translation": [
+        0.0,
+        0.279,
+        4.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ffab33",
+          "glow": 0.22,
+          "metallic": 0.25,
+          "roughness": 0.43,
+          "shape": "cell"
+        },
+        "motion": {
+          "bob": 0.113,
+          "phase": 0,
+          "rate": 2.6,
+          "spin": [
+            0,
+            1.84,
+            0
+          ]
+        },
+        "particles": {
+          "color": "#ffeb8d",
+          "fade": "#f8851a",
+          "lifetime": 1.19,
+          "preset": "fireflies",
+          "radius": 0.37,
+          "rate": 19,
+          "size": 0.072,
+          "speed": 0.6
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 100
+        }
+      },
+      "id": 234,
+      "name": "Flux cell 01",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.22
+      ],
+      "translation": [
+        0.0,
+        1.21,
+        4.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "light": {
+          "color": "#ffad2a",
+          "intensity": 5.4,
+          "range": 4.3
+        }
+      },
+      "id": 235,
+      "name": "Dock lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.66,
+        4.25
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "metallic": 0.38,
+          "shape": "cradle"
+        }
+      },
+      "id": 236,
+      "name": "Charging base",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "translation": [
+        -7.45,
+        0.0,
+        1.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb22d",
+          "glow": 1.65,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 237,
+      "name": "Charge indicator",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "translation": [
+        -7.45,
+        0.279,
+        1.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ffab33",
+          "glow": 0.22,
+          "metallic": 0.25,
+          "roughness": 0.43,
+          "shape": "cell"
+        },
+        "motion": {
+          "bob": 0.113,
+          "phase": 1,
+          "rate": 2.6,
+          "spin": [
+            0,
+            1.84,
+            0
+          ]
+        },
+        "particles": {
+          "color": "#ffeb8d",
+          "fade": "#f8851a",
+          "lifetime": 1.19,
+          "preset": "fireflies",
+          "radius": 0.37,
+          "rate": 19,
+          "size": 0.072,
+          "speed": 0.6
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 100
+        }
+      },
+      "id": 238,
+      "name": "Flux cell 02",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.22
+      ],
+      "translation": [
+        -7.45,
+        1.21,
+        1.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "light": {
+          "color": "#ffad2a",
+          "intensity": 5.4,
+          "range": 4.3
+        }
+      },
+      "id": 239,
+      "name": "Dock lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -7.45,
+        0.66,
+        1.15
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "metallic": 0.38,
+          "shape": "cradle"
+        }
+      },
+      "id": 240,
+      "name": "Charging base",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "translation": [
+        7.45,
+        0.0,
+        -2.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb22d",
+          "glow": 1.65,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 241,
+      "name": "Charge indicator",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "translation": [
+        7.45,
+        0.279,
+        -2.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ffab33",
+          "glow": 0.22,
+          "metallic": 0.25,
+          "roughness": 0.43,
+          "shape": "cell"
+        },
+        "motion": {
+          "bob": 0.113,
+          "phase": 2,
+          "rate": 2.6,
+          "spin": [
+            0,
+            1.84,
+            0
+          ]
+        },
+        "particles": {
+          "color": "#ffeb8d",
+          "fade": "#f8851a",
+          "lifetime": 1.19,
+          "preset": "fireflies",
+          "radius": 0.37,
+          "rate": 19,
+          "size": 0.072,
+          "speed": 0.6
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 100
+        }
+      },
+      "id": 242,
+      "name": "Flux cell 03",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.22
+      ],
+      "translation": [
+        7.45,
+        1.21,
+        -2.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "light": {
+          "color": "#ffad2a",
+          "intensity": 5.4,
+          "range": 4.3
+        }
+      },
+      "id": 243,
+      "name": "Dock lights",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        7.45,
+        0.66,
+        -2.7
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "metallic": 0.38,
+          "shape": "cradle"
+        }
+      },
+      "id": 244,
+      "name": "Charging base",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1.12
+      ],
+      "translation": [
+        0.0,
+        0.63,
+        -6.75
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb22d",
+          "glow": 1.65,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 245,
+      "name": "Charge indicator",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ],
+      "translation": [
+        0.0,
+        0.909,
+        -6.75
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "color": "#ffab33",
+          "glow": 0.22,
+          "metallic": 0.25,
+          "roughness": 0.43,
+          "shape": "cell"
+        },
+        "motion": {
+          "bob": 0.113,
+          "phase": 3,
+          "rate": 2.6,
+          "spin": [
+            0,
+            1.84,
+            0
+          ]
+        },
+        "particles": {
+          "color": "#ffeb8d",
+          "fade": "#f8851a",
+          "lifetime": 1.19,
+          "preset": "fireflies",
+          "radius": 0.37,
+          "rate": 19,
+          "size": 0.072,
+          "speed": 0.6
+        },
+        "pickup": {
+          "radius": 0.48,
+          "value": 100
+        }
+      },
+      "id": 246,
+      "name": "Flux cell 04",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.22
+      ],
+      "translation": [
+        0.0,
+        1.84,
+        -6.75
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "agent": {
+          "behavior": "patrol",
+          "radius": 1.4,
+          "speed": 1.65
+        },
+        "hazard": {
+          "penalty": 15,
+          "radius": 0.57
+        },
+        "mesh": {
+          "color": "#ff716c",
+          "glow": 0.16,
+          "shape": "drone"
+        },
+        "particles": {
+          "color": "#ff4631",
+          "fade": "#c51835",
+          "lifetime": 0.46,
+          "preset": "trail",
+          "rate": 30,
+          "size": 0.13,
+          "speed": 0.4
+        }
+      },
+      "id": 247,
+      "name": "Guardian",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.23
+      ],
+      "translation": [
+        -6.78,
+        1.1,
+        -2.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "agent": {
+          "behavior": "patrol",
+          "radius": 1.4,
+          "speed": 1.65
+        },
+        "hazard": {
+          "penalty": 15,
+          "radius": 0.57
+        },
+        "mesh": {
+          "color": "#ff716c",
+          "glow": 0.16,
+          "shape": "drone"
+        },
+        "particles": {
+          "color": "#ff4631",
+          "fade": "#c51835",
+          "lifetime": 0.46,
+          "preset": "trail",
+          "rate": 30,
+          "size": 0.13,
+          "speed": 0.4
+        }
+      },
+      "id": 248,
+      "name": "Guardian",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1.23
+      ],
+      "translation": [
+        6.78,
+        1.1,
+        2.5
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb958",
+          "glow": 0.43,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 249,
+      "name": "Lane guide",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.92,
+        0.4,
+        0.92
+      ],
+      "translation": [
+        0.0,
+        0.036,
+        1.55
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb958",
+          "glow": 0.43,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 250,
+      "name": "Lane guide",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.92,
+        0.4,
+        0.92
+      ],
+      "translation": [
+        0.0,
+        0.036,
+        0.05
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffb958",
+          "glow": 0.43,
+          "receive": false,
+          "shape": "chevrons",
+          "unlit": true
+        }
+      },
+      "id": 251,
+      "name": "Lane guide",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.92,
+        0.4,
+        0.92
+      ],
+      "translation": [
+        0.0,
+        0.036,
+        -1.45
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "body": {
+          "kind": "fixed"
+        },
+        "mesh": {
+          "color": "#536881",
+          "shape": "cube"
+        }
+      },
+      "id": 252,
+      "name": "Rear bulkhead",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        21.45,
+        2.04,
+        0.51
+      ],
+      "translation": [
+        0.0,
+        1.02,
+        11.72
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#ffc891",
+          "glow": 0.4,
+          "shape": "sphere",
+          "unlit": true
+        }
+      },
+      "id": 253,
+      "name": "Orbital giant",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "translation": [
+        -12.0,
+        14.0,
+        -48.0
+      ],
+      "visible": true
+    },
+    {
+      "components": {
+        "mesh": {
+          "cast": false,
+          "color": "#dce0d9",
+          "glow": 0.32,
+          "receive": false,
+          "shape": "halo",
+          "unlit": true
+        }
+      },
+      "id": 254,
+      "name": "Orbital ring",
+      "parent": null,
+      "rotation": [
+        0.0,
+        0.0,
+        -0.224951,
+        0.97437
+      ],
+      "scale": [
+        13.0,
+        7.0,
+        13.0
+      ],
+      "translation": [
+        -12.0,
+        14.0,
+        -48.0
+      ],
+      "visible": true
+    }
+  ],
+  "revision": 0,
+  "version": 1
+}

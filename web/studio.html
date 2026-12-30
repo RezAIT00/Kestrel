@@ -1,0 +1,187 @@
+<header id="top">
+  <div class="row brand">
+    <svg viewBox="0 0 36 34" width="31" height="30" aria-hidden="true"><path fill="#ffb04d" d="M1 3 20 9 27 6 35 11 27 13 23 21Z"/><path fill="#ff8246" d="M5 12 22 22 11 32 14 21Z"/><path fill="#ffe3a6" d="M19 2 26 5 21 7 12 4Z"/></svg>
+    <strong>Kestrel</strong>
+  </div>
+  <div class="row project-controls">
+    <button id="project-menu" data-action="projects" title="Scene menu"><i data-icon="layers"></i><span id="scene-name">Scene</span><i data-icon="down"></i></button>
+    <button id="save" data-action="save" title="Save scene (Ctrl S)" data-icon="save"></button>
+    <button id="levels" data-action="levels" title="Organize game levels" aria-label="Organize game levels"><i data-icon="layers"></i><span id="level-count">Levels</span></button>
+    <span class="v-sep"></span>
+    <button id="undo" data-action="undo" title="Undo (Ctrl Z)" data-icon="undo" disabled></button>
+    <button id="redo" data-action="redo" title="Redo (Ctrl Shift Z)" data-icon="redo" disabled></button>
+  </div>
+  <div class="transport row" aria-label="Play controls">
+    <button id="play" data-action="play" data-icon="play" title="Play (Space)"></button>
+    <button id="pause" data-action="pause" data-icon="pause" title="Pause (Space)" disabled></button>
+    <button id="step" data-action="step" data-icon="step" title="Step one tick"></button>
+    <button id="stop" data-action="stop" data-icon="stop" title="Stop (Esc)" disabled></button>
+  </div>
+  <div class="row top-end">
+    <button data-action="help" data-icon="help" title="Controls and shortcuts (?)"></button>
+    <button id="ai-button" data-tab="ai" title="AI lab"><i data-icon="ai"></i><span>AI Lab</span></button>
+    <button id="export" data-action="export" class="primary" title="Export playable HTML"><i data-icon="export"></i><span>Export</span></button>
+  </div>
+</header>
+<div id="workspace">
+  <aside id="hierarchy" aria-label="Scene">
+    <div class="panel-head row"><i data-icon="tree"></i><h2>Scene</h2><span id="count" class="count"></span><span class="grow"></span>
+      <button data-action="add" title="Add a node" data-icon="add"></button>
+      <button data-action="tree-menu" title="Scene actions" data-icon="more"></button>
+    </div>
+    <label class="search"><i data-icon="search"></i><input type="search" id="find-node" placeholder="Find node" aria-label="Find node" autocomplete="off" spellcheck="false"></label>
+    <div id="tree" role="tree" aria-label="Scene nodes"></div>
+    <div class="tree-bottom row">
+      <button id="add-node" data-action="add"><i data-icon="add"></i>Add node</button>
+      <span class="grow"></span>
+      <button data-action="duplicate" data-icon="duplicate" title="Duplicate subtree (Ctrl D)"></button>
+      <button data-action="delete" data-icon="trash" title="Delete subtree (Del)"></button>
+    </div>
+    <div class="resize horizontal" data-resize="left"></div>
+  </aside>
+  <div id="center">
+    <main id="viewport" aria-label="Viewport">
+      <div class="panel-head row" id="viewbar">
+        <button class="show-left" data-action="left" data-icon="tree" title="Show scene"></button>
+        <button data-action="view" id="view-mode" title="Camera views"><i data-icon="box"></i><span id="view-label">Perspective</span><i data-icon="down"></i></button>
+        <span class="v-sep"></span>
+        <button data-action="home" data-icon="home" title="Reset camera (Home)"></button>
+        <button data-action="focus" data-icon="focus" title="Frame selection (F)"></button>
+        <button data-toggle="grid" data-icon="grid" title="Grid overlay (G)"></button>
+        <button data-toggle="snap" data-icon="magnet" title="Snap transforms"></button>
+        <span class="grow"></span>
+        <button data-toggle="sound" title="Sound (M)"><i data-icon="mute"></i></button>
+        <button data-action="display" title="Viewport display"><i data-icon="shade"></i><i data-icon="down"></i></button>
+        <button data-action="full" data-icon="expand" id="expand" title="Maximize viewport (Shift Space)"></button>
+        <button class="show-right" data-action="right" data-icon="inspector" title="Show inspector"></button>
+      </div>
+      <div id="screen">
+        <canvas id="glcanvas" tabindex="0" aria-label="Game viewport"></canvas>
+        <nav id="tools" aria-label="Transform tools">
+          <button data-tool="select" data-icon="pointer" title="Select (1)"></button>
+          <button data-tool="move" data-icon="move" title="Move (2)"></button>
+          <button data-tool="rotate" data-icon="rotate" title="Rotate (3)"></button>
+          <button data-tool="scale" data-icon="scale" title="Scale (4)"></button>
+          <span></span>
+          <button data-tool="pan" data-icon="hand" title="Pan"></button>
+        </nav>
+        <div id="compass" title="Click an axis to align the camera" aria-label="Camera axes"></div>
+        <div id="view-status" class="row"></div>
+        <div id="sculpt-bar" class="row" hidden>
+          <select id="sculpt-tool" aria-label="Terrain brush">
+            <option value="raise">Raise</option><option value="lower">Lower</option>
+            <option value="smooth">Smooth</option><option value="flatten">Flatten</option>
+          </select>
+          <label>Radius<input type="number" id="sculpt-radius" min="0.01" max="500" step=".25" value="3.5"></label>
+          <label>Strength<input type="range" id="sculpt-strength" min=".01" max="1" step=".01" value=".6"></label>
+          <button id="sculpt-end" title="Finish sculpting (Esc)" data-icon="close"></button>
+        </div>
+        <div id="drop-hint" hidden>Drop to import</div>
+      </div>
+    </main>
+    <section id="dock">
+      <div class="resize vertical" data-resize="dock"></div>
+      <div id="tabs" class="row" role="tablist" aria-label="Workspace panels">
+        <button role="tab" data-tab="assets" title="Asset library"><i data-icon="library"></i><span>Assets</span></button>
+        <button role="tab" data-tab="timeline" title="Animation timeline"><i data-icon="diamond"></i><span>Timeline</span></button>
+        <button role="tab" data-tab="console" title="Console"><i data-icon="terminal"></i><span>Console</span><b id="error-count" hidden></b></button>
+        <button role="tab" data-tab="profiler" title="Profiler"><i data-icon="pulse"></i><span>Profiler</span></button>
+        <button role="tab" data-tab="ai" title="AI lab"><i data-icon="ai"></i><span>AI Lab</span></button>
+        <span class="grow"></span>
+        <button data-action="dock" id="fold-dock" title="Collapse dock" data-icon="down"></button>
+      </div>
+      <div class="tab" id="assets">
+        <div class="row asset-bar">
+          <button id="category" data-action="category"><i data-icon="folder"></i><span id="collection">Models</span><i data-icon="down"></i></button>
+          <div class="row" id="brush-controls" hidden>
+            <button data-brush="paint">Paint</button><button data-brush="fill">Fill</button>
+            <button data-brush="erase">Erase</button><button data-brush="off" title="End brush (Esc)" data-icon="close"></button>
+          </div>
+          <label class="search"><i data-icon="search"></i><input type="search" placeholder="Search assets" id="find-asset" aria-label="Search assets" autocomplete="off" spellcheck="false"></label>
+          <span class="grow"></span>
+          <button data-action="import" title="Import an asset"><i data-icon="import"></i>Import</button>
+        </div>
+        <div id="tiles"></div>
+      </div>
+      <div class="tab" id="timeline" hidden>
+        <div class="row timeline-controls">
+          <button id="preview-clip" data-icon="play" title="Preview animation"></button>
+          <button id="prev-key" title="Previous keyframe" data-icon="step"></button>
+          <button id="next-key" title="Next keyframe" data-icon="step"></button>
+          <input id="frame-index" type="number" min="0" max="36000" value="0" step="1" aria-label="Current frame">
+          <span>/</span><input id="clip-length" type="number" aria-label="Clip duration in frames" min="1" max="36000" step="1" value="120">
+          <select id="clip-playback" aria-label="Playback"><option value="loop">Loop</option><option value="once">Once</option><option value="ping_pong">Ping pong</option></select>
+          <span class="grow"></span>
+          <button id="record-key" class="subtle" title="Record current pose"><i data-icon="diamond"></i><span>Add key</span></button>
+          <button id="delete-key" data-icon="trash" title="Delete current key"></button>
+        </div>
+        <div id="clip-row" class="row">
+          <div id="track-title"></div>
+          <div id="ruler"><div id="ticks"></div><div id="lane"></div><div id="playhead"></div></div>
+        </div>
+        <div class="row timeline-foot"><span id="frame-time">0.00 s</span><span id="key-hint"></span><span class="grow"></span>
+          <select id="key-ease" aria-label="Key easing">
+            <option value="smooth">Smooth</option><option value="linear">Linear</option><option value="hold">Hold</option><option value="sine">Sine</option><option value="ease_in">Ease in</option><option value="ease_out">Ease out</option>
+          </select>
+        </div>
+      </div>
+      <div class="tab" id="console" hidden>
+        <div class="subbar row"><span>Runtime messages</span><span class="grow"></span><button data-action="clear"><i data-icon="trash"></i>Clear</button></div>
+        <div id="messages" role="log" aria-label="Runtime messages"></div>
+      </div>
+      <div class="tab" id="profiler" hidden>
+        <div id="numbers"></div>
+        <div id="plot"><canvas id="chart" aria-label="Frame time history"></canvas><span>Frame time · p95 (ms)</span></div>
+      </div>
+      <div class="tab" id="ai" hidden>
+        <div class="row ai-actions">
+          <button class="subtle" id="generate-level" data-action="generate"><i data-icon="ai"></i>Generate</button>
+          <button class="subtle" id="autoplay" data-action="autoplay"><i data-icon="path"></i><span>Auto-play</span></button>
+          <button data-action="test" id="test-scene"><i data-icon="bolt"></i>Run test</button>
+          <button data-action="sense" id="sense"><i data-icon="focus"></i>Sensors</button>
+          <button data-action="replays" id="replays"><i data-icon="rotate"></i><span>Replays</span><i data-icon="down"></i></button>
+          <button data-action="policies" id="policies"><i data-icon="bot"></i>Policies<i data-icon="down"></i></button>
+          <button data-action="context" title="Copy scene and tool definitions"><i data-icon="copy"></i>Copy context</button>
+          <button data-action="patch" title="Preview a scene patch"><i data-icon="code"></i>Review patch</button>
+        </div>
+        <div class="ai-content">
+          <div id="ai-status"></div>
+          <div id="test-result">Run a headless test from the saved transforms, or watch the route planner solve a level. Use context and patches with your preferred AI assistant.</div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <aside id="inspector" aria-label="Inspector">
+    <div class="resize horizontal" data-resize="right"></div>
+    <div class="panel-head row"><i data-icon="inspector"></i><h2>Inspector</h2><span class="grow"></span>
+      <button data-action="raw" title="Inspect node JSON" data-icon="code"></button>
+      <button data-action="node-menu" title="Node actions" data-icon="more"></button>
+    </div>
+    <div id="properties"></div>
+  </aside>
+</div>
+<footer class="row">
+  <span id="state" class="row"><b></b><span id="mode-label">Edit</span></span>
+  <span id="revision"></span>
+  <button id="message" data-tab="console" title="Open console">Starting renderer</button>
+  <span class="grow"></span>
+  <span id="stats"></span>
+  <span class="v-sep"></span>
+  <span class="runtime">WebGL · WASM</span>
+</footer>
+<div id="menu" role="menu" hidden></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal">
+  <div class="row"><h2 id="modal-title"></h2><span class="grow"></span><button data-action="close" title="Close" data-icon="close"></button></div>
+  <div id="modal-content"></div>
+  <div id="modal-actions" class="row"></div>
+</dialog>
+<input type="file" id="open-file" accept=".json" hidden>
+<input type="file" id="level-file" accept=".json" hidden>
+<input type="file" id="open-rust" accept=".rs,.wasm" hidden>
+<input type="file" id="open-replay" accept=".json" hidden>
+<input type="file" id="open-policy" accept=".json" hidden>
+<input type="file" id="load-prefab" accept=".json" hidden>
+<input type="file" id="import-file" accept=".glb,.gltf,.obj,.png,.jpg,.jpeg,.wav" hidden>
+<input type="file" id="mat-texture-file" accept=".png,.jpg,.jpeg" hidden>
+<input type="file" id="mat-library-file" accept=".material.json,.json" hidden>

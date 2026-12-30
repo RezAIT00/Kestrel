@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "name": "Relay Run",
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Cargo orbit",
+      "components": {
+        "world": {
+          "mode": "2d",
+          "sky": "#060f1d",
+          "horizon": "#13243a",
+          "stars": true,
+          "span": 12.6,
+          "width": 21.7,
+          "portrait_width": 8.9,
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "bloom": 0.53,
+          "threshold": 0.75,
+          "vignette": 0.33,
+          "saturation": 1.05,
+          "contrast": 1.025
+        },
+        "objective": {
+          "channel": 3,
+          "collect_all": false,
+          "limit_ticks": 2700,
+          "max_hits": 3,
+          "win": "STATION ONLINE",
+          "lose": "SIGNAL LOST",
+          "show_hints": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Pip",
+      "translation": [
+        -8,
+        2.85,
+        0
+      ],
+      "scale": [
+        1.11,
+        1.11,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "rover",
+          "color": "#ffbc42",
+          "layer": 15
+        },
+        "player": {
+          "speed": 4.7,
+          "radius": 0.34,
+          "bounds": [
+            -9.13,
+            -4.28,
+            9.13,
+            4.28
+          ]
+        },
+        "particles": {
+          "preset": "trail",
+          "offset": [
+            -0.32,
+            0,
+            0
+          ],
+          "size": 0.14,
+          "rate": 20,
+          "radius": 0.03,
+          "lifetime": 0.38,
+          "seed": 124,
+          "color": "#61f5e5",
+          "fade": "#6a74ec"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "HUD",
+      "components": {
+        "label": {
+          "text": "RELAY   {active} / 3",
+          "color": "#e5faff",
+          "anchor": "top_left",
+          "panel": true,
+          "size": 1.75
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Clock",
+      "parent": 3,
+      "components": {
+        "label": {
+          "text": "{remaining} S    + {lives}",
+          "color": "#ffbc42",
+          "anchor": "top_right",
+          "panel": true,
+          "size": 1.75
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Controls",
+      "parent": 3,
+      "components": {
+        "label": {
+          "text": "POWER BOTH RELAYS   >   REACH THE AIRLOCK",
+          "anchor": "bottom",
+          "size": 1.75,
+          "panel": true
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Hull"
+    },
+    {
+      "id": 7,
+      "name": "Freight"
+    },
+    {
+      "id": 8,
+      "name": "Power switches"
+    },
+    {
+      "id": 9,
+      "name": "Maintenance drones"
+    },
+    {
+      "id": 10,
+      "name": "Module 1",
+      "parent": 6,
+      "translation": [
+        -6.4,
+        0,
+        0
+      ],
+      "scale": [
+        6.4,
+        9.6,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "deck",
+          "color": "#23394b",
+          "layer": -10
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        -6.4,
+        -4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        -6.4,
+        4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Module 2",
+      "parent": 6,
+      "scale": [
+        6.4,
+        9.6,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "deck",
+          "color": "#213345",
+          "layer": -10
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        0,
+        -4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        0,
+        4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Module 3",
+      "parent": 6,
+      "translation": [
+        6.4,
+        0,
+        0
+      ],
+      "scale": [
+        6.4,
+        9.6,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "deck",
+          "color": "#253749",
+          "layer": -10
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        6.4,
+        -4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Edge rail",
+      "parent": 6,
+      "translation": [
+        6.4,
+        4.92,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.49,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        -9.76,
+        -2.46,
+        0
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        -9.76,
+        2.46,
+        0
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        -3.2,
+        -1.85,
+        0
+      ],
+      "scale": [
+        5.9,
+        0.66,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.33,
+            2.95
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        -3.2,
+        4.12,
+        0
+      ],
+      "scale": [
+        1.36,
+        0.66,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.33,
+            0.68
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        9.76,
+        -2.46,
+        0
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        9.76,
+        2.46,
+        0
+      ],
+      "scale": [
+        4.92,
+        0.56,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#627e93",
+          "layer": 3
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        3.2,
+        1.85,
+        0
+      ],
+      "scale": [
+        5.9,
+        0.66,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.33,
+            2.95
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        3.2,
+        -4.12,
+        0
+      ],
+      "scale": [
+        1.36,
+        0.66,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.33,
+            0.68
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        -7.31,
+        0,
+        0
+      ],
+      "scale": [
+        4.62,
+        0.62,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            2.31,
+            0.31
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        0.92,
+        0.04,
+        0
+      ],
+      "scale": [
+        4.58,
+        0.64,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            2.29,
+            0.32
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Reinforced wall",
+      "parent": 6,
+      "translation": [
+        7.99,
+        -0.32,
+        0
+      ],
+      "scale": [
+        3.22,
+        0.64,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "bulkhead",
+          "color": "#6d8ca0",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            1.61,
+            0.32
+          ]
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "Cargo 1",
+      "parent": 7,
+      "translation": [
+        -8.28,
+        -3.44,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#d98743",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "Cargo 2",
+      "parent": 7,
+      "translation": [
+        -6.96,
+        -3.44,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "Cargo 3",
+      "parent": 7,
+      "translation": [
+        -8.28,
+        -2.12,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "Cargo 4",
+      "parent": 7,
+      "translation": [
+        -5.95,
+        1.28,
+        0
+      ],
+      "scale": [
+        1.14,
+        1.14,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#62889a",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5471999999999999,
+            0.5471999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "Cargo 5",
+      "parent": 7,
+      "translation": [
+        -1.85,
+        -3.48,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "Cargo 6",
+      "parent": 7,
+      "translation": [
+        -1.85,
+        -2.16,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#9766b6",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 37,
+      "name": "Cargo 7",
+      "parent": 7,
+      "translation": [
+        -0.53,
+        -3.48,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#7162a9",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 38,
+      "name": "Cargo 8",
+      "parent": 7,
+      "translation": [
+        1.7,
+        1.29,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 39,
+      "name": "Cargo 9",
+      "parent": 7,
+      "translation": [
+        8.47,
+        -3.64,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "Cargo 10",
+      "parent": 7,
+      "translation": [
+        8.47,
+        -2.32,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#349788",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "Cargo 11",
+      "parent": 7,
+      "translation": [
+        7.15,
+        -3.64,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#349788",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 42,
+      "name": "Cargo 12",
+      "parent": 7,
+      "translation": [
+        5.08,
+        3.75,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#465872",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 43,
+      "name": "Cargo 13",
+      "parent": 7,
+      "translation": [
+        5.08,
+        2.43,
+        0
+      ],
+      "scale": [
+        1.23,
+        1.23,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "cargo",
+          "color": "#5583a8",
+          "layer": 3
+        },
+        "blocker": {
+          "half_extents": [
+            0.5903999999999999,
+            0.5903999999999999
+          ]
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "Circuit 1",
+      "parent": 8
+    },
+    {
+      "id": 51,
+      "name": "Relay 1",
+      "parent": 50,
+      "translation": [
+        -4.72,
+        -2.94,
+        0
+      ],
+      "scale": [
+        1.8,
+        1.8,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "relay",
+          "color": "#ffbc42",
+          "layer": 2
+        },
+        "trigger": {
+          "channel": 1,
+          "requires": 0,
+          "radius": 0.63
+        },
+        "audio": {
+          "clip": "click",
+          "trigger": "activate",
+          "own_events": true,
+          "pitch": 1.05
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\npub fn update(ctx: &mut Context) {\n    ctx.tint = if ctx.signal((ctx.params[0] as u8).clamp(1, 32)) {\n        [0.41, 0.74, 0.74]\n    } else {\n        [1.0; 3]\n    };\n}\n",
+          "params": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "AGFzbQEAAAABCAJgAAF/YAAAAwMCAAEEBQFwAQEBBQQBAQEIBggBfwFBgIADCwcvAwZtZW1vcnkCABBrZXN0cmVsX2ZyYW1lX3YxAAAPa2VzdHJlbF90aWNrX3YxAAEK+QICCABBgICDgAAL7QICAX0Bf0EAQQAoAsyBg4AAQQBHNgLMgYOAAEEAQQAoAqiBg4AAQQBHNgKogYOAAEEAQQAoAuiAg4AAQQBHNgLogIOAAEEAQQAoAuSAg4AAQQBHNgLkgIOAAEEAQQAoAuCAg4AAQQBHNgLggIOAAEEAQQAoAsyAg4AAQQBHNgLMgIOAAEEAQQAoAryAg4AAQQBHNgK8gIOAAEEAQQAoArCAg4AAQQBHNgKwgIOAAEEAQQAoAqyAg4AAQQBHNgKsgIOAAEEAQQAoAqCAg4AAQQBHNgKggIOAAEEAQQAoApyAg4AAQQBHNgKcgIOAAEEAQ6RwPT9DAACAP0EAKALsgIOAAEH/AUEAKgKsgYOAACIA/AFBACAAQwAAAABgGyAAQwAAf0NeGyIBQSAgAUEgSRtBf2pBACABG0H/AXF2QQFxIgEbIgA4ApCBg4AAQQAgADgCjIGDgABBAEOF69E+QwAAgD8gARs4AoiBg4AACwDXAQ9rZXN0cmVsLnJ1c3QudjF1c2Uga2VzdHJlbDo6c2NyaXB0OjpDb250ZXh0OwoKcHViIGZuIHVwZGF0ZShjdHg6ICZtdXQgQ29udGV4dCkgewogICAgY3R4LnRpbnQgPSBpZiBjdHguc2lnbmFsKChjdHgucGFyYW1zWzBdIGFzIHU4KS5jbGFtcCgxLCAzMikpIHsKICAgICAgICBbMC40MSwgMC43NCwgMC43NF0KICAgIH0gZWxzZSB7CiAgICAgICAgWzEuMDsgM10KICAgIH07Cn0K"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "Energy lock 1",
+      "parent": 50,
+      "translation": [
+        -3.2,
+        2.28,
+        0
+      ],
+      "scale": [
+        0.64,
+        2.46,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "field",
+          "color": "#ffbc42",
+          "layer": 4
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        },
+        "blocker": {
+          "half_extents": [
+            0.23,
+            1.24
+          ]
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "Activated 1",
+      "parent": 50,
+      "translation": [
+        -4.72,
+        -2.94,
+        0
+      ],
+      "components": {
+        "receiver": {
+          "channel": 1
+        },
+        "particles": {
+          "preset": "fireflies",
+          "seed": 57,
+          "rate": 12,
+          "lifetime": 0.91,
+          "speed": 0.3,
+          "radius": 0.68,
+          "size": 0.094,
+          "color": "#ffbc42",
+          "fade": "#acebff"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "Number 1",
+      "parent": 50,
+      "translation": [
+        -4.72,
+        -1.8,
+        0
+      ],
+      "components": {
+        "label": {
+          "anchor": "world",
+          "text": "01",
+          "panel": false,
+          "size": 1.5,
+          "color": "#ffbc42"
+        },
+        "receiver": {
+          "channel": 1,
+          "show_when_on": false
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "Green light 1",
+      "parent": 50,
+      "translation": [
+        -4.72,
+        -2.94,
+        0
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        1
+      ],
+      "components": {
+        "receiver": {
+          "channel": 1
+        },
+        "sprite": {
+          "shape": "orb",
+          "color": "#61f5e5",
+          "layer": 5
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "Circuit 2",
+      "parent": 8
+    },
+    {
+      "id": 61,
+      "name": "Relay 2",
+      "parent": 60,
+      "translation": [
+        0.87,
+        3.16,
+        0
+      ],
+      "scale": [
+        1.8,
+        1.8,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "relay",
+          "color": "#bb9bff",
+          "layer": 2
+        },
+        "trigger": {
+          "channel": 2,
+          "requires": 1,
+          "radius": 0.63
+        },
+        "audio": {
+          "clip": "click",
+          "trigger": "activate",
+          "own_events": true,
+          "pitch": 1.3
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\npub fn update(ctx: &mut Context) {\n    ctx.tint = if ctx.signal((ctx.params[0] as u8).clamp(1, 32)) {\n        [0.41, 0.74, 0.74]\n    } else {\n        [1.0; 3]\n    };\n}\n",
+          "params": [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "AGFzbQEAAAABCAJgAAF/YAAAAwMCAAEEBQFwAQEBBQQBAQEIBggBfwFBgIADCwcvAwZtZW1vcnkCABBrZXN0cmVsX2ZyYW1lX3YxAAAPa2VzdHJlbF90aWNrX3YxAAEK+QICCABBgICDgAAL7QICAX0Bf0EAQQAoAsyBg4AAQQBHNgLMgYOAAEEAQQAoAqiBg4AAQQBHNgKogYOAAEEAQQAoAuiAg4AAQQBHNgLogIOAAEEAQQAoAuSAg4AAQQBHNgLkgIOAAEEAQQAoAuCAg4AAQQBHNgLggIOAAEEAQQAoAsyAg4AAQQBHNgLMgIOAAEEAQQAoAryAg4AAQQBHNgK8gIOAAEEAQQAoArCAg4AAQQBHNgKwgIOAAEEAQQAoAqyAg4AAQQBHNgKsgIOAAEEAQQAoAqCAg4AAQQBHNgKggIOAAEEAQQAoApyAg4AAQQBHNgKcgIOAAEEAQ6RwPT9DAACAP0EAKALsgIOAAEH/AUEAKgKsgYOAACIA/AFBACAAQwAAAABgGyAAQwAAf0NeGyIBQSAgAUEgSRtBf2pBACABG0H/AXF2QQFxIgEbIgA4ApCBg4AAQQAgADgCjIGDgABBAEOF69E+QwAAgD8gARs4AoiBg4AACwDXAQ9rZXN0cmVsLnJ1c3QudjF1c2Uga2VzdHJlbDo6c2NyaXB0OjpDb250ZXh0OwoKcHViIGZuIHVwZGF0ZShjdHg6ICZtdXQgQ29udGV4dCkgewogICAgY3R4LnRpbnQgPSBpZiBjdHguc2lnbmFsKChjdHgucGFyYW1zWzBdIGFzIHU4KS5jbGFtcCgxLCAzMikpIHsKICAgICAgICBbMC40MSwgMC43NCwgMC43NF0KICAgIH0gZWxzZSB7CiAgICAgICAgWzEuMDsgM10KICAgIH07Cn0K"
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "Energy lock 2",
+      "parent": 60,
+      "translation": [
+        3.2,
+        -2.28,
+        0
+      ],
+      "scale": [
+        0.64,
+        2.46,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "field",
+          "color": "#bb9bff",
+          "layer": 4
+        },
+        "receiver": {
+          "channel": 2,
+          "show_when_on": false
+        },
+        "blocker": {
+          "half_extents": [
+            0.23,
+            1.24
+          ]
+        }
+      }
+    },
+    {
+      "id": 63,
+      "name": "Activated 2",
+      "parent": 60,
+      "translation": [
+        0.87,
+        3.16,
+        0
+      ],
+      "components": {
+        "receiver": {
+          "channel": 2
+        },
+        "particles": {
+          "preset": "fireflies",
+          "seed": 58,
+          "rate": 12,
+          "lifetime": 0.91,
+          "speed": 0.3,
+          "radius": 0.68,
+          "size": 0.094,
+          "color": "#bb9bff",
+          "fade": "#acebff"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "name": "Number 2",
+      "parent": 60,
+      "translation": [
+        0.87,
+        4.3,
+        0
+      ],
+      "components": {
+        "label": {
+          "anchor": "world",
+          "text": "02",
+          "panel": false,
+          "size": 1.5,
+          "color": "#bb9bff"
+        },
+        "receiver": {
+          "channel": 2,
+          "show_when_on": false
+        }
+      }
+    },
+    {
+      "id": 65,
+      "name": "Green light 2",
+      "parent": 60,
+      "translation": [
+        0.87,
+        3.16,
+        0
+      ],
+      "scale": [
+        0.39,
+        0.39,
+        1
+      ],
+      "components": {
+        "receiver": {
+          "channel": 2
+        },
+        "sprite": {
+          "shape": "orb",
+          "color": "#61f5e5",
+          "layer": 5
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "Docking bay",
+      "parent": 8,
+      "translation": [
+        7.78,
+        2.54,
+        0
+      ],
+      "scale": [
+        1.96,
+        1.96,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "airlock",
+          "color": "#61f5e5",
+          "layer": 2
+        },
+        "trigger": {
+          "channel": 3,
+          "requires": 2,
+          "radius": 0.64
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "Exit sign",
+      "parent": 70,
+      "translation": [
+        0,
+        0.67,
+        0
+      ],
+      "components": {
+        "label": {
+          "anchor": "world",
+          "text": "EXIT",
+          "color": "#61f5e5",
+          "size": 1.5,
+          "panel": false
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "Watcher 1",
+      "parent": 9,
+      "translation": [
+        -6.3,
+        -1.22,
+        0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "sentry",
+          "color": "#ff456a",
+          "layer": 6
+        },
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\n/// Parameters are speed, phase and displacement on each axis.\npub fn update(ctx: &mut Context) {\n    let [speed, phase, x, y, z, ..] = ctx.params;\n    let wave = (ctx.time * speed + phase).sin();\n    ctx.offset(wave * x, wave * y, wave * z);\n}\n",
+          "params": [
+            1.66,
+            0.4,
+            1.7,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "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"
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "Watcher 2",
+      "parent": 9,
+      "translation": [
+        -0.56,
+        1.43,
+        0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "sentry",
+          "color": "#ff456a",
+          "layer": 6
+        },
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\n/// Parameters are speed, phase and displacement on each axis.\npub fn update(ctx: &mut Context) {\n    let [speed, phase, x, y, z, ..] = ctx.params;\n    let wave = (ctx.time * speed + phase).sin();\n    ctx.offset(wave * x, wave * y, wave * z);\n}\n",
+          "params": [
+            2.1,
+            2.5,
+            1.31,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "AGFzbQEAAAABFwRgAAF/YAAAYAZ/f39/f38Bf2ABfQF9AwYFAAECAwMEBQFwAQEBBQQBAQEIBggBfwFBgIADCwcvAwZtZW1vcnkCABBrZXN0cmVsX2ZyYW1lX3YxAAAPa2VzdHJlbF90aWNrX3YxAAEK4y0FCABB2IKDgAALuQMCCX0Kf0EAKgLIg4OAACEAQQAqAoyEg4AAIQFBACoCzIODgAAhAkEAKgKQhIOAACEDQQAqAtCDg4AAIQRBACoClISDgAAhBUEAKgKIhIOAACEGQQAqAoSEg4AAIQdBACoC4IKDgAAhCEEAKAL0goOAACEJQQAoAviCg4AAIQpBACgChIODgAAhC0EAKAKIg4OAACEMQQAoApSDg4AAIQ1BACgCpIODgAAhDkEAKAK4g4OAACEPQQAoAryDg4AAIRBBACgCwIODgAAhEUEAKAKAhIOAACESQQBBACgCpISDgABBAEc2AqSEg4AAQQAgEkEARzYCgISDgABBACARQQBHNgLAg4OAAEEAIBBBAEc2AryDg4AAQQAgD0EARzYCuIODgABBACAOQQBHNgKkg4OAAEEAIA1BAEc2ApSDg4AAQQAgDEEARzYCiIODgABBACALQQBHNgKEg4OAAEEAIApBAEc2AviCg4AAQQAgCUEARzYC9IKDgABBACAEIAUgBiAIIAeUkhCEgICAACIGlJI4AtyDg4AAQQAgAiADIAaUkjgC2IODgABBACAAIAEgBpSSOALUg4OAAAupHwgHfwF8CH8BfAV/AXwFfwF8I4CAgIAAQbAEayIGJICAgIAAIAZCADcDmAEgBkIANwOQASAGQgA3A4gBIAZCADcDgAEgBkIANwN4IAZCADcDcCAGQgA3A2ggBkIANwNgIAZCADcDWCAGQgA3A1AgBkIANwNIIAZCADcDQCAGQgA3AzggBkIANwMwIAZCADcDKCAGQgA3AyAgBkIANwMYIAZCADcDECAGQgA3AwggBkIANwMAIAZCADcDuAIgBkIANwOwAiAGQgA3A6gCIAZCADcDoAIgBkIANwOYAiAGQgA3A5ACIAZCADcDiAIgBkIANwOAAiAGQgA3A/gBIAZCADcD8AEgBkIANwPoASAGQgA3A+ABIAZCADcD2AEgBkIANwPQASAGQgA3A8gBIAZCADcDwAEgBkIANwO4ASAGQgA3A7ABIAZCADcDqAEgBkIANwOgASAGQgA3A9gDIAZCADcD0AMgBkIANwPIAyAGQgA3A8ADIAZCADcDuAMgBkIANwOwAyAGQgA3A6gDIAZCADcDoAMgBkIANwOYAyAGQgA3A5ADIAZCADcDiAMgBkIANwOAAyAGQgA3A/gCIAZCADcD8AIgBkIANwPoAiAGQgA3A+ACIAZCADcD2AIgBkIANwPQAiAGQgA3A8gCIAZCADcDwAIgBkHgA2pBAEHQAPwLACAFQQJ0KAKAgIOAACIHIAFBf2oiCGohCSAEQX1qQRhtIgpBACAKQQBKGyILIAhrIQogC0ECdCABQQJ0a0GUgIOAAGohDEEAIQEDQAJAAkAgCkEATg0ARAAAAAAAAAAAIQ0MAQsgDCgCALchDQsgBiABQQN0aiANOQMAAkAgASAJTw0AIAxBBGohDCAKQQFqIQogASABIAlJaiIBIAlNDQELC0EAIQoDQCAKIAhqIQlEAAAAAAAAAAAhDUEAIQECQANAIA0gACABQQN0aisDACAGIAkgAWtBA3RqKwMAoqAhDSABIAhPDQEgASABIAhJaiIBIAhNDQALCyAGQcACaiAKQQN0aiANOQMAAkAgCiAHTw0AIAogCiAHSWoiCiAHTQ0BCwtEAAAAAAAA8H9EAAAAAAAA4H8gBCALQWhsaiIOQWhqIg9B/g9LIhAbRAAAAAAAAAAARAAAAAAAAGADIA9BuXBJIhEbRAAAAAAAAPA/IA9BgnhIIhIbIA9B/wdKIhMbIA9B/RcgD0H9F0kbQYJwaiAOQel3aiAQGyIUIA9B8GggD0HwaEsbQZIPaiAOQbEHaiARGyIVIA8gEhsgExtB/wdqrUI0hr+iIRYgB0ECdCAGQeADampBfGohF0EvIA5rQR9xIRhBMCAOa0EfcSEZIA9BAEohGiAPQX9qIRsgByEKAkADQCAGQcACaiAKIgRBA3RqKwMAIQ0CQCAERQ0AIAZB4ANqIQkgBCEBA0AgCSANIA1EAAAAAAAAcD6i/AK3IhxEAAAAAAAAcMGioPwCNgIAIAZBwAJqIAFBA3RqQXhqKwMAIBygIQ0gAUEBRiIKDQEgCUEEaiEJQQEgAUF/aiAKGyIBDQALCwJAAkACQCATDQAgEg0BIA8hAQwCCyANRAAAAAAAAOB/oiINRAAAAAAAAOB/oiANIBAbIQ0gFCEBDAELIA1EAAAAAAAAYAOiIg1EAAAAAAAAYAOiIA0gERshDSAVIQELIA0gAUH/B2qtQjSGv6IiDSANRAAAAAAAAMA/opxEAAAAAAAAIMCioCINIA38AiIdt6EhDQJAAkACQAJAAkACQCAaDQACQCAPDQAgBkHgA2ogBEECdGpBfGooAgBBF3UhHgwCC0ECIR5BACEfIA1EAAAAAAAA4D9mRQ0FDAILIAZB4ANqIARBAnRqQXxqIgEgASgCACIBIAEgGXUiASAZdGsiCTYCACAJIBh1IR4gASAdaiEdCyAeQQFIDQELQQEhCQJAIARFDQBBACEKQQAhDAJAIARBAUYNACAEQQFxISAgBEEecSEfQQAhCiAGQeADaiEBQQAhDANAIAEoAgAhCQJAAkACQAJAIAxFDQBB////ByEMDAELIAlFDQFBgICACCEMCyABIAwgCWs2AgBBACEMDAELQQEhDAsgAUEEaiIhKAIAIQkCQAJAAkACQCAMDQBB////ByEMDAELIAlFDQFBgICACCEMCyAhIAwgCWs2AgBBASEMQQAhCQwBC0EAIQxBASEJCyABQQhqIQEgHyAKQQJqIgpHDQALICBFDQELIAZB4ANqIApBAnRqIgooAgAhAQJAAkAgDEUNAEH///8HIQkMAQtBASEJIAFFDQFBgICACCEJCyAKIAkgAWs2AgBBACEJCwJAIBpFDQBB////AyEBAkACQCAbDgIBAAILQf///wEhAQsgBkHgA2ogBEECdGpBfGoiCiAKKAIAIAFxNgIACyAdQQFqIR0gHkECRg0BCyAeIR8MAQtEAAAAAAAA8D8gDaEiDSANIBahIAkbIQ1BAiEfCwJAIA1EAAAAAAAAAABiDQAgFyEBIAQhCgJAIAcgBEF/aiIJSw0AQQAhDAJAA0AgBkHgA2ogCUECdGooAgAgDHIhDCAHIAlPDQEgByAJIAcgCUlrIglNDQALCyAXIQEgBCEKIAxFDQAgBkHgA2ogBEECdGpBfGohAQNAIARBf2ohBCAPQWhqIQ8gASgCACEIIAFBfGohASAIRQ0ADAQLCwNAIApBAWohCiABKAIAIQkgAUF8aiEBIAlFDQALIAQgCk8NASAEQQFqIQwDQCAGIAwgCGoiCUEDdGogDCALakECdCgCkICDgAC3OQMAQQAhAUQAAAAAAAAAACENAkADQCANIAAgAUEDdGorAwAgBiAJIAFrQQN0aisDAKKgIQ0gASAITw0BIAEgASAISWoiASAITQ0ACwsgBkHAAmogDEEDdGogDTkDACAMIAwgCklqIQEgDCAKTw0CIAEhDCABIApNDQAMAgsLCwJAAkACQAJAQQAgD2siAUH/B0oNACABQYJ4Tg0DIA1EAAAAAAAAYAOiIQ0gAUG4cE0NAUHJByAPayEBDAMLIA1EAAAAAAAA4H+iIQ0gAUH+D0sNAUGBeCAPayEBDAILIA1EAAAAAAAAYAOiIQ0gAUHwaCABQfBoSxtBkg9qIQEMAQsgDUQAAAAAAADgf6IhDSABQf0XIAFB/RdJG0GCcGohAQsCQAJAIA0gAUH/B2qtQjSGv6IiDUQAAAAAAABwQWYNACANIRwMAQsgBkHgA2ogBEECdGogDSANRAAAAAAAAHA+ovwCtyIcRAAAAAAAAHDBoqD8AjYCACAEQQFqIQQgDiEPCyAGQeADaiAEQQJ0aiAc/AI2AgALAkACQAJAAkAgD0H/B0oNACAPQYJ4SA0BRAAAAAAAAPA/IQ0MAwsgD0H+D0sNASAPQYF4aiEPRAAAAAAAAOB/IQ0MAgsCQCAPQbhwTQ0AIA9ByQdqIQ9EAAAAAAAAYAMhDQwCCyAPQfBoIA9B8GhLG0GSD2ohD0QAAAAAAAAAACENDAELIA9B/RcgD0H9F0kbQYJwaiEPRAAAAAAAAPB/IQ0LIA0gD0H/B2qtQjSGv6IhDQJAAkAgBEEBcUUNACAEIQAMAQsgBkHAAmogBEEDdGogDSAGQeADaiAEQQJ0aigCALeiOQMAIA1EAAAAAAAAcD6iIQ0gBEF/aiEACwJAIARFDQAgAEEDdCAGQcACampBeGohASAAQQJ0IAZB4ANqakF8aiEIA0AgASANRAAAAAAAAHA+oiIcIAgoAgC3ojkDACABQQhqIA0gCEEEaigCALeiOQMAIAFBcGohASAIQXhqIQggHEQAAAAAAABwPqIhDSAAQQFHIQkgAEF+aiEAIAkNAAsLIARBAWohHiAGQcACaiAEQQN0aiEJIAQhAQNAAkACQAJAIAcgBCABIgxrIgsgByALSRsiAQ0ARAAAAAAAAAAAIQ1BACEIDAELIAFBAWoiAUEBcSEhIAFBfnEhCkQAAAAAAAAAACENQQAhAUEAIQgDQCANIAFBmIKDgABqKwMAIAkgAWoiACsDAKKgIAFBoIKDgABqKwMAIABBCGorAwCioCENIAFBEGohASAKIAhBAmoiCEcNAAsgIUUNAQsgDSAIQQN0KwOYgoOAACAGQcACaiAIIAxqQQN0aisDAKKgIQ0LIAZBoAFqIAtBA3RqIA05AwAgCUF4aiEJIAxBf2ohASAMDQALAkACQAJAAkAgBQ4EAQICAAELRAAAAAAAAAAAISICQCAERQ0AIAQhAQJAA0AgBkGgAWogAUEDdGoiCEF4aiIAIAArAwAiDSAIKwMAIhygIhY5AwAgCCAcIA0gFqGgOQMAIAFBAUYiCA0BQQEgAUF/aiAIGyIBDQALCyAEQQFGDQAgBCEBAkADQCAGQaABaiABQQN0aiIIQXhqIgAgACsDACINIAgrAwAiHKAiFjkDACAIIBwgDSAWoaA5AwAgAUECRiIIDQFBAiABQX9qIAgbIgFBAUsNAAsLRAAAAAAAAAAAISIDQCAiIAZBoAFqIARBA3RqKwMAoCEiIARBAkYiAQ0BQQIgBEF/aiABGyIEQQFLDQALCyAGKwOgASENAkAgHw0AIAIgDTkDACACICI5AxAgAiAGKwOoATkDCAwDCyACIA2aOQMAIAIgIpo5AxAgAiAGKwOoAZo5AwgMAgsCQAJAIB5BA3EiAA0ARAAAAAAAAAAAIQ0gBCEIDAELIAZBoAFqIARBA3RqIQFEAAAAAAAAAAAhDSAEIQgDQCAIQX9qIQggDSABKwMAoCENIAFBeGohASAAQX9qIgANAAsLAkAgBEEDSQ0AIAhBA3QgBkGgAWpqQWhqIQEDQCANIAFBGGorAwCgIAFBEGorAwCgIAFBCGorAwCgIAErAwCgIQ0gAUFgaiEBIAhBA0chACAIQXxqIQggAA0ACwsgAiANmiANIB8bOQMADAELAkACQCAeQQNxIgANAEQAAAAAAAAAACENIAQhCAwBCyAGQaABaiAEQQN0aiEBRAAAAAAAAAAAIQ0gBCEIA0AgCEF/aiEIIA0gASsDAKAhDSABQXhqIQEgAEF/aiIADQALCwJAIARBA0kNACAIQQN0IAZBoAFqakFoaiEBA0AgDSABQRhqKwMAoCABQRBqKwMAoCABQQhqKwMAoCABKwMAoCENIAFBYGohASAIQQNHIQAgCEF8aiEIIAANAAsLIAIgDZogDSAfGzkDACAGKwOgASANoSENAkAgBEUNAEEBIQEDQCANIAZBoAFqIAFBA3RqKwMAoCENIAEgBE8NASABIAEgBElqIgEgBE0NAAsLIAIgDZogDSAfGzkDCAsgBkGwBGokgICAgAAgHUEHcQvmCgYBfwF8An8BfAF/AXwjgICAgABBEGsiASSAgICAACAAuyECAkACQCAAvCIDQf////8HcSIEQdufpPoDSQ0AAkAgBEHSp+2DBEkNAAJAIARB1uOIhwRJDQACQAJAAkACQAJAIARB////+wdLDQAgAUIANwMIAkACQCAEQdqfpO4ESw0AIAIgAkSDyMltMF/kP6JEAAAAAAAAOEOgRAAAAAAAADjDoCIFRAAAAFD7Ifm/oqAgBURjYhphtBBRvqKgIQIgBfwCIQQMAQsgASAEIARBF3ZB6n5qIgZBF3Rrvrs5AwAgAUEBIAFBCGpBASAGQQAQgoCAgAAhBAJAIANBAEgNACABKwMIIQIMAQtBACAEayEEIAErAwiaIQILIARBA3EOBAIDBAECCyAAIACTIQAMBwsgAiACoiICRIFeDP3//9+/okQAAAAAAADwP6AgAiACoiIFREI6BeFTVaU/oqAgAiAFoiACRGlQ7uBCk/k+okQnHg/oh8BWv6CioLaMIQAMBgsgAiACIAKiIgWiIgcgBSAFoqIgBUSnRjuMh83GPqJEdOfK4vkAKr+goiACIAcgBUSy+26JEBGBP6JEd6zLVFVVxb+goqCgtiEADAULIAIgAqIiAkSBXgz9///fv6JEAAAAAAAA8D+gIAIgAqIiBURCOgXhU1WlP6KgIAIgBaIgAkRpUO7gQpP5PqJEJx4P6IfAVr+goqC2IQAMBAsgAiACoiIFIAKaoiIHIAUgBaKiIAVEp0Y7jIfNxj6iRHTnyuL5ACq/oKIgByAFRLL7bokQEYE/okR3rMtUVVXFv6CiIAKhoLYhAAwDCwJAIARB4Nu/hQRJDQBEGC1EVPshGcBEGC1EVPshGUAgA0F/ShsgAqAiBSAFIAWiIgKiIgcgAiACoqIgAkSnRjuMh83GPqJEdOfK4vkAKr+goiAFIAcgAkSy+26JEBGBP6JEd6zLVFVVxb+goqCgtiEADAMLAkAgA0EASA0AIAJE0iEzf3zZEsCgIgIgAqIiAkSBXgz9///fv6JEAAAAAAAA8D+gIAIgAqIiBURCOgXhU1WlP6KgIAIgBaIgAkRpUO7gQpP5PqJEJx4P6IfAVr+goqC2jCEADAMLIAJE0iEzf3zZEkCgIgIgAqIiAkSBXgz9///fv6JEAAAAAAAA8D+gIAIgAqIiBURCOgXhU1WlP6KgIAIgBaIgAkRpUO7gQpP5PqJEJx4P6IfAVr+goqC2IQAMAgsCQCAEQeSX24AESQ0ARBgtRFT7IQnARBgtRFT7IQlAIANBf0obIAKgIgUgBaIiAiAFmqIiByACIAKioiACRKdGO4yHzcY+okR058ri+QAqv6CiIAcgAkSy+26JEBGBP6JEd6zLVFVVxb+goiAFoaC2IQAMAgsCQCADQQBIDQAgAkQYLURU+yH5v6AiAiACoiICRIFeDP3//9+/okQAAAAAAADwP6AgAiACoiIFREI6BeFTVaU/oqAgAiAFoiACRGlQ7uBCk/k+okQnHg/oh8BWv6CioLYhAAwCCyACRBgtRFT7Ifk/oCICIAKiIgJEgV4M/f//37+iRAAAAAAAAPA/oCACIAKiIgVEQjoF4VNVpT+ioCACIAWiIAJEaVDu4EKT+T6iRCceD+iHwFa/oKKgtowhAAwBCwJAIARBgICAzANJDQAgAiACoiIFIAKiIgcgBSAFoqIgBUSnRjuMh83GPqJEdOfK4vkAKr+goiAHIAVEsvtuiRARgT+iRHesy1RVVcW/oKIgAqCgtiEADAELIAEgAEMAAIADlCAAQwAAgHuSIARBgICABEkbOAIIIAEqAggaCyABQRBqJICAgIAAIAALCgAgABCDgICAAAsL4QIBAEGAgAML2AIDAAAABAAAAAQAAAAGAAAAg/miAERObgD8KRUA0VcnAN009QBi28AAPJmVAEGQQwBjUf4Au96rALdhxQA6biQA0k1CAEkG4AAJ6i4AHJLRAOsd/gApsRwA6D6nAPU1ggBEuy4AnOmEALQmcABBfl8A1pE5AFODOQCc9DkAi1+EACj5vQD4HzsA3v+XAA+YBQARL+8AClqLAG0fbQDPfjYACcsnAEZPtwCeZj8ALepfALondQDl68cAPXvxAPc5BwCSUooA+2vqAB+xXwAIXY0AMANWAHv8RgDwq2sAILzPADb0mgDjqR0AXmGRAAgb5gCFmWUAoBRfAI1AaACA2P8AJ3NNAAYGMQDKVhUAyahzAHviYABrjMAAAAAAQPsh+T8AAAAALUR0PgAAAICYRvg8AAAAYFHMeDsAAACAgxvwOQAAAEAgJXo4AAAAgCKC4zYAAAAAHfNpNQCkAg9rZXN0cmVsLnJ1c3QudjF1c2Uga2VzdHJlbDo6c2NyaXB0OjpDb250ZXh0OwoKLy8vIFBhcmFtZXRlcnMgYXJlIHNwZWVkLCBwaGFzZSBhbmQgZGlzcGxhY2VtZW50IG9uIGVhY2ggYXhpcy4KcHViIGZuIHVwZGF0ZShjdHg6ICZtdXQgQ29udGV4dCkgewogICAgbGV0IFtzcGVlZCwgcGhhc2UsIHgsIHksIHosIC4uXSA9IGN0eC5wYXJhbXM7CiAgICBsZXQgd2F2ZSA9IChjdHgudGltZSAqIHNwZWVkICsgcGhhc2UpLnNpbigpOwogICAgY3R4Lm9mZnNldCh3YXZlICogeCwgd2F2ZSAqIHksIHdhdmUgKiB6KTsKfQo="
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "Watcher 3",
+      "parent": 9,
+      "translation": [
+        4.93,
+        -0.86,
+        0
+      ],
+      "scale": [
+        1.16,
+        1.16,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "sentry",
+          "color": "#ff456a",
+          "layer": 6
+        },
+        "hazard": {
+          "radius": 0.32
+        },
+        "script": {
+          "source": "use kestrel::script::Context;\n\n/// Parameters are speed, phase and displacement on each axis.\npub fn update(ctx: &mut Context) {\n    let [speed, phase, x, y, z, ..] = ctx.params;\n    let wave = (ctx.time * speed + phase).sin();\n    ctx.offset(wave * x, wave * y, wave * z);\n}\n",
+          "params": [
+            1.48,
+            0.25,
+            0.0,
+            2.73,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wasm": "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"
+        }
+      }
+    }
+  ]
+}

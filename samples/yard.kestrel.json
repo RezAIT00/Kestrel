@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "Impact Yard",
+  "nodes": [
+    {"id":1,"name":"Sky","components":{"world":{"sky":"#8699bb","horizon":"#d9ddd8","target":[0,2.3,0],"pitch":23,"distance":17}}},
+    {"id":2,"name":"Floor","scale":[14,0.7,11],"translation":[0,-0.35,0],"components":{"mesh":{"shape":"cube","color":"#5b7181"},"body":{"kind":"fixed"},"material":{"color":"#e1efff","metallic":0.85,"roughness":0.51,"emission_color":"#34dae7","glow":0.75,"uv_scale":[3.5,2.75],"maps":{"pattern":"panel","seed":1}}}},
+    {"id":5,"name":"Box 2","translation":[-2.24,0.56,0],"components":{"mesh":{"shape":"cube","color":"#e56756"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":6,"name":"Box 3","translation":[-1.12,0.56,0],"components":{"mesh":{"shape":"cube","color":"#e56756"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":7,"name":"Box 4","translation":[0,0.56,0],"components":{"mesh":{"shape":"cube","color":"#e56756"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":8,"name":"Box 5","translation":[1.12,0.56,0],"components":{"mesh":{"shape":"cube","color":"#e56756"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":9,"name":"Box 6","translation":[2.24,0.56,0],"components":{"mesh":{"shape":"cube","color":"#e56756"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":10,"name":"Box 7","translation":[-1.6800000000000002,1.6,0],"components":{"mesh":{"shape":"cube","color":"#e5aa58"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":11,"name":"Box 8","translation":[-0.56,1.6,0],"components":{"mesh":{"shape":"cube","color":"#e5aa58"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":12,"name":"Box 9","translation":[0.56,1.6,0],"components":{"mesh":{"shape":"cube","color":"#e5aa58"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":13,"name":"Box 10","translation":[1.6800000000000002,1.6,0],"components":{"mesh":{"shape":"cube","color":"#e5aa58"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":14,"name":"Box 11","translation":[-1.12,2.64,0],"components":{"mesh":{"shape":"cube","color":"#86c9ba"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":15,"name":"Box 12","translation":[0,2.64,0],"components":{"mesh":{"shape":"cube","color":"#86c9ba"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":16,"name":"Box 13","translation":[1.12,2.64,0],"components":{"mesh":{"shape":"cube","color":"#86c9ba"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":17,"name":"Box 14","translation":[-0.56,3.68,0],"components":{"mesh":{"shape":"cube","color":"#6982cd"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":18,"name":"Box 15","translation":[0.56,3.68,0],"components":{"mesh":{"shape":"cube","color":"#6982cd"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":19,"name":"Box 16","translation":[0,4.720000000000001,0],"components":{"mesh":{"shape":"cube","color":"#e9eeed"},"body":{"kind":"dynamic","friction":0.69,"restitution":0.08}}},
+    {"id":100,"name":"Impact sphere","scale":[1.75,1.75,1.75],"translation":[-0.42,6.3,4.48],"components":{"mesh":{"shape":"sphere","color":"#40556f","metallic":0.9,"roughness":0.16},"body":{"kind":"dynamic","shape":"sphere","velocity":[0,0,-5.06],"mass":9,"restitution":0.33},"material":{"color":"#97d9ff","metallic":1,"roughness":0.26,"uv_scale":[3,1.5],"maps":{"pattern":"carbon"}}}}
+  ]
+}

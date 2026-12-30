@@ -1,0 +1,11 @@
+[package]
+name = "kestrel-draw3d"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true
+miniquad.workspace = true
+kestrel-geometry.workspace = true

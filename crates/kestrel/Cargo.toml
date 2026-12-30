@@ -1,0 +1,71 @@
+[package]
+name = "kestrel"
+description = "Composable Rust game engine for native and WebAssembly"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+project = ["dep:kestrel-project", "scene", "physics2d", "physics3d", "ai", "script"]
+default = ["2d", "3d"]
+window = ["dep:miniquad", "kestrel-input/miniquad"]
+2d = ["window", "dep:kestrel-draw2d", "geometry"]
+postfx = ["2d"]
+3d = ["window", "dep:kestrel-draw3d", "geometry"]
+geometry = ["dep:kestrel-geometry"]
+physics2d = ["dep:kestrel-physics2d"]
+physics3d = ["dep:kestrel-physics3d"]
+import = ["dep:kestrel-import", "kestrel-project?/import"]
+animation = ["dep:kestrel-animation"]
+audio = ["dep:kestrel-audio"]
+nav = ["dep:kestrel-nav"]
+ai = ["dep:kestrel-ai"]
+net = ["dep:kestrel-net"]
+sockets = ["net", "dep:kestrel-sockets"]
+bridge = ["dep:kestrel-bridge"]
+script = ["dep:kestrel-script"]
+particles = ["dep:kestrel-particles"]
+ui = ["dep:kestrel-ui"]
+terrain = ["dep:kestrel-terrain"]
+tiles = ["dep:kestrel-tiles"]
+scene = ["dep:kestrel-scene"]
+tasks = ["dep:kestrel-tasks"]
+assets = ["dep:kestrel-assets"]
+full = ["2d", "3d", "postfx", "physics2d", "physics3d", "import", "animation", "audio", "nav", "ai", "net", "sockets", "bridge", "script", "particles", "ui", "terrain", "tiles", "scene", "tasks", "assets", "project"]
+
+[dependencies]
+kestrel-project = {workspace = true, optional = true}
+glam.workspace = true
+miniquad = {workspace = true, optional = true}
+kestrel-ecs.workspace = true
+kestrel-input.workspace = true
+kestrel-physics2d = {workspace = true, optional = true}
+kestrel-physics3d = {workspace = true, optional = true}
+kestrel-import = {workspace = true, optional = true}
+kestrel-animation = {workspace = true, optional = true}
+kestrel-audio = {workspace = true, optional = true}
+kestrel-nav = {workspace = true, optional = true}
+kestrel-ai = {workspace = true, optional = true}
+kestrel-net = {workspace = true, optional = true}
+kestrel-sockets = {workspace = true, optional = true}
+kestrel-bridge = {workspace = true, optional = true}
+kestrel-script = {workspace = true, optional = true}
+kestrel-particles = {workspace = true, optional = true}
+kestrel-ui = {workspace = true, optional = true}
+kestrel-terrain = {workspace = true, optional = true}
+kestrel-tiles = {workspace = true, optional = true}
+kestrel-scene = {workspace = true, optional = true}
+kestrel-tasks = {workspace = true, optional = true}
+kestrel-assets = {workspace = true, optional = true}
+kestrel-geometry = {workspace = true, optional = true}
+kestrel-draw2d = {workspace = true, optional = true}
+kestrel-draw3d = {workspace = true, optional = true}
+
+[[example]]
+name = "orbit"
+required-features = ["2d", "3d"]
+
+[[example]]
+name = "bounce"
+required-features = ["2d"]

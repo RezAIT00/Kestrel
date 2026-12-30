@@ -1,0 +1,20 @@
+[package]
+name = "kestrel-cli"
+description = "Local game project tools, WebAssembly exporter and MCP server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[[bin]]
+name = "kestrel"
+path = "src/main.rs"
+# The library owns target/doc/kestrel. CLI usage is available through --help.
+doc = false
+
+[dependencies]
+kestrel-script.workspace = true
+kestrel-assets.workspace = true
+kestrel-project = {workspace = true, features = ["import"]}
+kestrel-web.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,10 @@
+/target/
+**/target/
+/dist/
+/.lab/
+*.pdb
+*.log
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc

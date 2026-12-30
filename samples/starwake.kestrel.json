@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "Starwake",
+  "nodes": [
+    {"id":1,"name":"Night sky","components":{"world":{"mode":"2d","sky":"#111532","horizon":"#331d4b","stars":true,"span":12.5,"target":[0,0,0],"bloom":0.64,"threshold":0.72,"vignette":0.38,"contrast":1.06,"saturation":1.15}}},
+    {"id":2,"name":"Vesper","scale":[4.3,4.3,4.3],"translation":[4.52,-2.8,0],"components":{"sprite":{"shape":"planet","color":"#c083fc","layer":-8}}},
+    {"id":3,"name":"Wisp","scale":[1.52,1.52,1.52],"translation":[-4.97,1.2,0],"components":{"sprite":{"shape":"ship","color":"#73f5ec","layer":8},"particles":{"preset":"trail","offset":[-0.28,0,0],"seed":37,"lifetime":0.48,"size":0.29},"player":{"speed":4.4,"radius":0.25,"bounds":[-7,-5.1,7,5.1]}}},
+    {"id":4,"name":"Scout","scale":[0.68,0.68,0.68],"translation":[-5.9,2,0],"components":{"sprite":{"shape":"orb","color":"#34dfd0","layer":7},"agent":{"behavior":"follow","speed":3.9,"distance":0.95}}},
+    {"id":5,"name":"Interceptor","scale":[1.15,1.15,1.15],"translation":[4.78,3.43,0],"components":{"sprite":{"shape":"ship","color":"#ff6279","layer":5},"agent":{"behavior":"hunt","speed":1.3,"distance":0.2},"hazard":{"radius":0.37,"penalty":2}}},
+    {"id":6,"name":"Sun fragments","components":{}},
+    {"id":7,"name":"Debris field","components":{}},
+    {"id":8,"name":"Transit ring","scale":[2.66,2.66,2.66],"translation":[-5,1.2,0],"components":{"sprite":{"shape":"gate","color":"#7befef","layer":-1},"motion":{"spin":[0,0,0.22]}}},
+    {"id":9,"name":"Halley","scale":[2,2,2],"translation":[-5.15,-4.5,0],"components":{"sprite":{"shape":"comet","color":"#ffc0e3","layer":-4}}},
+    {"id":10,"name":"Fragment 1","parent":6,"scale":[0.86,0.86,0.86],"translation":[-5.6,-2.8,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":0,"spin":[0,0,0.3]}}},
+    {"id":11,"name":"Fragment 2","parent":6,"scale":[0.86,0.86,0.86],"translation":[-2.6,3.56,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":1,"spin":[0,0,0.3]}}},
+    {"id":12,"name":"Fragment 3","parent":6,"scale":[0.86,0.86,0.86],"translation":[-0.76,-0.02,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":2,"spin":[0,0,0.3]}}},
+    {"id":13,"name":"Fragment 4","parent":6,"scale":[0.86,0.86,0.86],"translation":[1.12,-4.14,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":3,"spin":[0,0,0.3]}}},
+    {"id":14,"name":"Fragment 5","parent":6,"scale":[0.86,0.86,0.86],"translation":[3.52,1.83,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":4,"spin":[0,0,0.3]}}},
+    {"id":15,"name":"Fragment 6","parent":6,"scale":[0.86,0.86,0.86],"translation":[5.83,-0.97,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":5,"spin":[0,0,0.3]}}},
+    {"id":16,"name":"Fragment 7","parent":6,"scale":[0.86,0.86,0.86],"translation":[6.04,4.03,0],"components":{"sprite":{"shape":"star","color":"#ffcc58","layer":3},"pickup":{"radius":0.48,"value":10},"motion":{"bob":0.11,"rate":2.2,"phase":6,"spin":[0,0,0.3]}}},
+    {"id":20,"name":"Meteor 1","parent":7,"scale":[1.84,1.84,1.84],"rotation":[0,0,0,1],"translation":[-3.46,-1.57,0],"components":{"sprite":{"shape":"asteroid","color":"#8c70ad","layer":0},"blocker":{"radius":0.7728}}},
+    {"id":21,"name":"Meteor 2","parent":7,"scale":[1.06,1.06,1.06],"rotation":[0,0,0.479425538604203,0.8775825618903728],"translation":[-1.88,-3.94,0],"components":{"sprite":{"shape":"asteroid","color":"#6a679f","layer":0},"blocker":{"radius":0.4452}}},
+    {"id":22,"name":"Meteor 3","parent":7,"scale":[1.4,1.4,1.4],"rotation":[0,0,0.8414709848078965,0.5403023058681398],"translation":[1.04,2.09,0],"components":{"sprite":{"shape":"asteroid","color":"#bf779f","layer":0},"blocker":{"radius":0.588}}},
+    {"id":23,"name":"Meteor 4","parent":7,"scale":[0.65,0.65,0.65],"rotation":[0,0,0.9974949866040544,0.0707372016677029],"translation":[2.05,3.04,0],"components":{"sprite":{"shape":"asteroid","color":"#8c70ad","layer":0},"blocker":{"radius":0.273}}},
+    {"id":24,"name":"Meteor 5","parent":7,"scale":[1.41,1.41,1.41],"rotation":[0,0,0.9092974268256817,-0.4161468365471424],"translation":[2.43,-1.45,0],"components":{"sprite":{"shape":"asteroid","color":"#6a679f","layer":0},"blocker":{"radius":0.5922}}},
+    {"id":25,"name":"Meteor 6","parent":7,"scale":[0.87,0.87,0.87],"rotation":[0,0,0.5984721441039565,-0.8011436155469337],"translation":[5.9,1.45,0],"components":{"sprite":{"shape":"asteroid","color":"#bf779f","layer":0},"blocker":{"radius":0.3654}}},
+    {"id":26,"name":"Meteor 7","parent":7,"scale":[0.81,0.81,0.81],"rotation":[0,0,0.1411200080598672,-0.9899924966004454],"translation":[-5.6,3.81,0],"components":{"sprite":{"shape":"asteroid","color":"#8c70ad","layer":0},"blocker":{"radius":0.3402}}},
+    {"id":27,"name":"Meteor 8","parent":7,"scale":[0.72,0.72,0.72],"rotation":[0,0,-0.35078322768961984,-0.9364566872907963],"translation":[0.01,4.34,0],"components":{"sprite":{"shape":"asteroid","color":"#6a679f","layer":0},"blocker":{"radius":0.3024}}},
+    {"id":28,"name":"Meteor 9","parent":7,"scale":[0.74,0.74,0.74],"rotation":[0,0,-0.7568024953079282,-0.6536436208636119],"translation":[-2.17,1.46,0],"components":{"sprite":{"shape":"asteroid","color":"#bf779f","layer":0},"blocker":{"radius":0.31079999999999997}}},
+    {"id":29,"name":"Meteor 10","parent":7,"scale":[0.62,0.62,0.62],"rotation":[0,0,-0.977530117665097,-0.2107957994307797],"translation":[3.97,-4.48,0],"components":{"sprite":{"shape":"asteroid","color":"#8c70ad","layer":0},"blocker":{"radius":0.26039999999999996}}},
+    {"id":30,"name":"Meteor 11","parent":7,"scale":[0.6,0.6,0.6],"rotation":[0,0,-0.9589242746631385,0.28366218546322625],"translation":[-6.43,-0.71,0],"components":{"sprite":{"shape":"asteroid","color":"#6a679f","layer":0},"blocker":{"radius":0.252}}}
+  ]
+}

@@ -1,0 +1,15 @@
+[package]
+name = "kestrel-import"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+glam.workspace = true
+kestrel-geometry.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+base64 = "0.22"
+png = "0.18"
+zune-jpeg = { version = "0.5", default-features = false, features = ["std"] }

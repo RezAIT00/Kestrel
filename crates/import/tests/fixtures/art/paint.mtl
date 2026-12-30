@@ -1,0 +1,11 @@
+newmtl Red paint
+Kd 1 0.25 0
+d 0.5
+Pr 0.25
+Pm 0.75
+map_Kd check.png
+
+newmtl Back
+Ke 0 0.5 0
+Tr 0.2
+map_Ke check.png

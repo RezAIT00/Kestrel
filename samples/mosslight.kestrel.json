@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "name": "Mosslight",
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Forest light",
+      "components": {
+        "world": {
+          "mode": "2d",
+          "sky": "#193340",
+          "horizon": "#162836",
+          "span": 16.2,
+          "width": 26,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Garden paths",
+      "translation": [
+        -12.5,
+        -7.5,
+        0
+      ],
+      "components": {
+        "tiles": {
+          "tile_size": 1,
+          "rows": [
+            "ttttttttttwwwtttttttttttt",
+            "tgggfttgggwwwggtttgggpttt",
+            "tgttppprggwwwgggggrfppttt",
+            "tgttgpgrrbbbbbrrfrrfspggt",
+            "tggrrrffgwwwgggrrrrgsgggt",
+            "tttrtgttggwwwgttrgggssggt",
+            "tggrggttgpwwwgttpssgfgggt",
+            "tgrrrrrrpppwwwgppprrrrwwt",
+            "tgffggrgtpgwwwgfpgggfrwwt",
+            "twwgssrgtrrbbbrrfggssrgwt",
+            "twwgggrttgggwwwgttgsgpgwt",
+            "twwwwgpgfgfgwwwfttggpppgt",
+            "twwwwppprrrrbbbrrrrrrpttt",
+            "tgwwwgpgttgfgwwwgtggggttt",
+            "tttttttttttttwwwttttttttt"
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Rowan",
+      "translation": [
+        -10,
+        0,
+        0
+      ],
+      "scale": [
+        1.12,
+        1.12,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "scout",
+          "color": "#ff6848",
+          "layer": 8
+        },
+        "player": {
+          "speed": 4.65,
+          "radius": 0.25,
+          "bounds": [
+            -11.5,
+            -6.5,
+            11.5,
+            6.5
+          ],
+          "face_direction": false
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Forest lights",
+      "components": {}
+    },
+    {
+      "id": 5,
+      "name": "Wisp 1",
+      "parent": 4,
+      "translation": [
+        -7,
+        -5,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Wisp 2",
+      "parent": 4,
+      "translation": [
+        -6,
+        5,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 1
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Wisp 3",
+      "parent": 4,
+      "translation": [
+        -3,
+        0,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 2
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Wisp 4",
+      "parent": 4,
+      "translation": [
+        9,
+        -5,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 3
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Wisp 5",
+      "parent": 4,
+      "translation": [
+        4,
+        0,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 4
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Wisp 6",
+      "parent": 4,
+      "translation": [
+        9,
+        4,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        1
+      ],
+      "components": {
+        "sprite": {
+          "shape": "star",
+          "color": "#ffc341",
+          "layer": 2
+        },
+        "pickup": {
+          "radius": 0.41,
+          "value": 5
+        },
+        "motion": {
+          "bob": 0.07,
+          "rate": 3,
+          "phase": 5
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "version": 1,
+  "name": "Ridgeline",
+  "nodes": [
+    {
+      "id": 1,
+      "name": "First light",
+      "components": {
+        "world": {
+          "mode": "3d",
+          "sky": "#6daee1",
+          "horizon": "#ffe4c3",
+          "ambient": "#97adce",
+          "sun": "#ffe4bf",
+          "strength": 3.45,
+          "sun_direction": [
+            0.28,
+            -0.95,
+            -0.49
+          ],
+          "target": [
+            0,
+            3.7,
+            0
+          ],
+          "distance": 34,
+          "yaw": 24,
+          "pitch": 36,
+          "fog": 0.009,
+          "shadows": true,
+          "contrast": 1.07,
+          "saturation": 1.14,
+          "vignette": 0.18,
+          "bloom": 0.16,
+          "threshold": 0.82,
+          "radar": true
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Blue Ridge",
+      "components": {
+        "terrain": {
+          "preset": "alpine",
+          "seed": 713,
+          "cells": 96,
+          "spacing": 0.82,
+          "frequency": 2.65,
+          "height_scale": 0.57,
+          "erosion": 1,
+          "foliage": 0.34,
+          "skirt": 11,
+          "water": true,
+          "water_level": 1.25,
+          "edits": [
+            {
+              "tool": "flatten",
+              "at": [
+                0,
+                0
+              ],
+              "level": 3.1,
+              "radius": 9,
+              "strength": 1
+            },
+            {
+              "tool": "flatten",
+              "at": [
+                -4,
+                -2
+              ],
+              "level": 3.1,
+              "radius": 6,
+              "strength": 1
+            },
+            {
+              "tool": "flatten",
+              "at": [
+                -3.4,
+                6.1
+              ],
+              "level": 3.2,
+              "radius": 7,
+              "strength": 0.95
+            },
+            {
+              "tool": "flatten",
+              "at": [
+                6,
+                5
+              ],
+              "radius": 6,
+              "level": 3.2,
+              "strength": 0.95
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Ranger",
+      "translation": [
+        0,
+        0,
+        2
+      ],
+      "scale": [
+        1.44,
+        1.44,
+        1.44
+      ],
+      "components": {
+        "player": {
+          "speed": 6,
+          "radius": 0.49,
+          "bounds": [
+            -11,
+            -9,
+            11,
+            9
+          ]
+        },
+        "mesh": {
+          "shape": "pilot"
+        },
+        "ground": {}
+      }
+    },
+    {
+      "id": 4,
+      "name": "North cabin",
+      "translation": [
+        -4,
+        0,
+        -2
+      ],
+      "rotation": [
+        0,
+        0.23770262642713458,
+        0,
+        0.9713379748520297
+      ],
+      "scale": [
+        1.38,
+        1.38,
+        1.38
+      ],
+      "components": {
+        "mesh": {
+          "shape": "cabin"
+        },
+        "ground": {},
+        "particles": {
+          "preset": "smoke",
+          "rate": 8,
+          "size": 0.46,
+          "opacity": 0.46,
+          "offset": [
+            0.838,
+            2.84,
+            -0.24
+          ],
+          "lifetime": 2.6,
+          "speed": 0.72,
+          "radius": 0.056
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Windmill",
+      "translation": [
+        4,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        -0.24740395925452294,
+        0,
+        0.9689124217106447
+      ],
+      "scale": [
+        1.38,
+        1.38,
+        1.38
+      ],
+      "components": {
+        "mesh": {
+          "shape": "windmill"
+        },
+        "ground": {}
+      }
+    },
+    {
+      "id": 6,
+      "name": "Wildflowers",
+      "translation": [
+        2,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Wildflowers",
+      "translation": [
+        4.5,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Wildflowers",
+      "translation": [
+        4.2,
+        0,
+        -1
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Wildflowers",
+      "translation": [
+        -2.5,
+        0,
+        2.6
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Wildflowers",
+      "translation": [
+        -6,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Wildflowers",
+      "translation": [
+        -0.5,
+        0,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        0.31930878585700095,
+        0,
+        0.9476507264148157
+      ],
+      "scale": [
+        1.74,
+        1.74,
+        1.74
+      ],
+      "components": {
+        "mesh": {
+          "shape": "flower"
+        },
+        "ground": {
+          "align": true
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Ember 1",
+      "translation": [
+        -7,
+        1.1,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff771c",
+          "roughness": 0.29,
+          "glow": 0.38
+        },
+        "ground": {},
+        "pickup": {
+          "radius": 0.6
+        },
+        "motion": {
+          "bob": 0.15,
+          "rate": 3,
+          "spin": [
+            0,
+            1.6,
+            0
+          ],
+          "phase": 0
+        },
+        "particles": {
+          "preset": "fireflies",
+          "rate": 10,
+          "radius": 0.68,
+          "lifetime": 2.3,
+          "size": 0.106,
+          "speed": 0.13,
+          "seed": 204
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "Ember 2",
+      "translation": [
+        1,
+        1.1,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff771c",
+          "roughness": 0.29,
+          "glow": 0.38
+        },
+        "ground": {},
+        "pickup": {
+          "radius": 0.6
+        },
+        "motion": {
+          "bob": 0.15,
+          "rate": 3,
+          "spin": [
+            0,
+            1.6,
+            0
+          ],
+          "phase": 1
+        },
+        "particles": {
+          "preset": "fireflies",
+          "rate": 10,
+          "radius": 0.68,
+          "lifetime": 2.3,
+          "size": 0.106,
+          "speed": 0.13,
+          "seed": 221
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Ember 3",
+      "translation": [
+        8.5,
+        1.1,
+        -2.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff771c",
+          "roughness": 0.29,
+          "glow": 0.38
+        },
+        "ground": {},
+        "pickup": {
+          "radius": 0.6
+        },
+        "motion": {
+          "bob": 0.15,
+          "rate": 3,
+          "spin": [
+            0,
+            1.6,
+            0
+          ],
+          "phase": 2
+        },
+        "particles": {
+          "preset": "fireflies",
+          "rate": 10,
+          "radius": 0.68,
+          "lifetime": 2.3,
+          "size": 0.106,
+          "speed": 0.13,
+          "seed": 238
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Ember 4",
+      "translation": [
+        6,
+        1.1,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff771c",
+          "roughness": 0.29,
+          "glow": 0.38
+        },
+        "ground": {},
+        "pickup": {
+          "radius": 0.6
+        },
+        "motion": {
+          "bob": 0.15,
+          "rate": 3,
+          "spin": [
+            0,
+            1.6,
+            0
+          ],
+          "phase": 3
+        },
+        "particles": {
+          "preset": "fireflies",
+          "rate": 10,
+          "radius": 0.68,
+          "lifetime": 2.3,
+          "size": 0.106,
+          "speed": 0.13,
+          "seed": 255
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Ember 5",
+      "translation": [
+        -4,
+        1.1,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": {
+        "mesh": {
+          "shape": "crystal",
+          "color": "#ff771c",
+          "roughness": 0.29,
+          "glow": 0.38
+        },
+        "ground": {},
+        "pickup": {
+          "radius": 0.6
+        },
+        "motion": {
+          "bob": 0.15,
+          "rate": 3,
+          "spin": [
+            0,
+            1.6,
+            0
+          ],
+          "phase": 4
+        },
+        "particles": {
+          "preset": "fireflies",
+          "rate": 10,
+          "radius": 0.68,
+          "lifetime": 2.3,
+          "size": 0.106,
+          "speed": 0.13,
+          "seed": 272
+        }
+      }
+    }
+  ]
+}
