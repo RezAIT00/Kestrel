@@ -4,7 +4,7 @@ A modular Rust game engine and offline scene editor. Build a game with Rust, or 
 
 ## Start here
 
-The private repository’s **Releases** page includes `Kestrel-SDK-Windows-x64.zip`, the standalone Studio editor and a playable browser game. Extract the SDK to use the Windows player, compiler tools and sample projects.
+[Download Kestrel](https://github.com/RezAIT00/Kestrel/releases) to get `Kestrel-SDK-Windows-x64.zip`, the standalone Studio editor and a playable browser game. Extract the SDK to use the Windows player, compiler tools and sample projects.
 
 **Low-CPU mode on Windows** — Run `.\tools\quiet.ps1 .\kestrel.exe dev my-game --check` or `.\tools\quiet.ps1 cargo check -p kestrel-project` to limit that command and its children to one logical processor at below-normal priority, with a combined 2% CPU cap. The packaged editor and data-only games work without compiling Rust.
 
